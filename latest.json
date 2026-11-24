@@ -1,15 +1,105 @@
 {
- "version": "2.0.116",
- "build": 716,
+ "version": "2.0.117",
+ "build": 717,
  "minBuild": 696,
- "publishedAt": "2026-11-23T16:54:02-03:00",
+ "publishedAt": "2026-11-23T23:45:08-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/2m1i71dq0ah5g?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/111al7n318slo?utm_source=firebase-tools"
  },
  "ios": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:ios:f9e34c550a560ab4546895/releases/1r99vkp66tl2o?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:ios:f9e34c550a560ab4546895/releases/3uorrhivodqp8?utm_source=firebase-tools"
  },
  "history": [
+  {
+   "version": "2.0.117",
+   "build": 717,
+   "date": "23/11",
+   "items": {
+    "new": [
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "Ladeira antes de aceitar",
+      "body": "a linha debaixo do card diz quanto a rua sobe até o embarque e até o destino",
+      "highlight": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "Rua em 3D na oferta",
+      "body": "o Ver abre o relevo com a rota pintada pela rampa; arraste para girar, ▶ percorre",
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "Foto da rua",
+      "body": "marcadores no embarque, no destino e em cada ladeira abrem a foto do Google daquele ponto",
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🧩",
+      "area": "Painel rápido",
+      "title": "Corrida ativa em 3D na gaveta",
+      "body": "a etapa no relevo, com trânsito, pedágio e lugares marcados",
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Mapa dos embarques",
+      "body": "o que você e outros marcaram no balão, em hexágonos; toque mostra, troca e abre a corrida",
+      "highlight": true
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Ruas em 3D pelo embarque",
+      "body": "o caminho até um embarque marcado no relevo, com todas as ruas pela rampa"
+     },
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Ver a ladeira em 3D",
+      "body": "em Janela da análise, desliga o botão Ver e deixa só o aviso",
+      "platforms": [
+       "android"
+      ]
+     }
+    ],
+    "changed": [],
+    "fixed": [
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "Motivo do nível anterior",
+      "body": "trocar de Evitar para Complicado não deixa mais o motivo velho na marcação"
+     }
+    ]
+   },
+   "new": [
+    "Ladeira antes de aceitar: a linha debaixo do card diz quanto a rua sobe até o embarque e até o destino",
+    "Rua em 3D na oferta: o Ver abre o relevo com a rota pintada pela rampa; arraste para girar, ▶ percorre",
+    "Foto da rua: marcadores no embarque, no destino e em cada ladeira abrem a foto do Google daquele ponto",
+    "Corrida ativa em 3D na gaveta: a etapa no relevo, com trânsito, pedágio e lugares marcados",
+    "Mapa dos embarques: o que você e outros marcaram no balão, em hexágonos; toque mostra, troca e abre a corrida",
+    "Ruas em 3D pelo embarque: o caminho até um embarque marcado no relevo, com todas as ruas pela rampa",
+    "Ver a ladeira em 3D: em Janela da análise, desliga o botão Ver e deixa só o aviso"
+   ],
+   "changed": [],
+   "fixed": [
+    "Motivo do nível anterior: trocar de Evitar para Complicado não deixa mais o motivo velho na marcação"
+   ]
+  },
   {
    "version": "2.0.116",
    "build": 716,
@@ -567,189 +657,6 @@
    "fixed": [
     "App fechando sozinho: a bolinha da energia derrubava o app quando ia aparecer, parado na jornada"
    ]
-  },
-  {
-   "version": "2.0.107",
-   "build": 707,
-   "date": "18/11",
-   "items": {
-    "new": [
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Recarga e abastecimento na viagem",
-      "body": "kWh ou litros, valor e onde; a bateria de depois vira leitura no mesmo km",
-      "highlight": true
-     },
-     {
-      "emoji": "🎯",
-      "area": "Metas",
-      "title": "Carona na meta",
-      "body": "a carona encerrada soma o que sobrou no dia em que começou; vinculada conta pela jornada"
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Pedágios do caminho na encerrada",
-      "body": "as praças por onde o GPS passou, com Paguei e Não paguei"
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Não viajou na encerrada",
-      "body": "ao lado do Recebi; sai do a receber e fica riscado, com toque longo para desfazer"
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Recarregou em…?",
-      "body": "a bateria subiu sem recarga lançada; o Didur Driver acha a parada pelo GPS e propõe lançar"
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Energia gasta sobre a altitude",
-      "body": "na encerrada, o gasto ao longo do caminho com o relevo; o dedo anda no mapa"
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Quem não embarcou, no Encerrar",
-      "body": "sem Embarcou e sem pagar vira pergunta antes do resumo: Não veio ou Veio"
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Para a próxima",
-      "body": "na encerrada, o que a viagem ensinou: atraso, onde recarregar e a sobra por passageiro"
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Consumo aprendido por trecho",
-      "body": "a chegada prevista usa o que as viagens anteriores gastaram no mesmo caminho"
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Meus carregadores",
-      "body": "a recarga na rua salva o carregador com o preço pago; lista e detalhe a partir de Recargas"
-     },
-     {
-      "emoji": "🎯",
-      "area": "Metas",
-      "title": "Banco de energia",
-      "body": "o que está no carro, o preço médio e o que entrou e saiu; Li a bateria e Recarreguei num toque"
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Plano de energia",
-      "body": "onde parar, quanto pôr e com quanto chega; mais barato ou menos paradas, alvo de 10 a 30%"
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Chovendo na leitura do painel",
-      "body": "marcado pelo clima do lugar; a leitura grava altitude e velocidade junto"
-     },
-     {
-      "emoji": "📲",
-      "area": "App",
-      "title": "Widget Caixa da energia no Início",
-      "body": "o que está no carro, o preço médio e a última recarga; toque abre o banco"
-     },
-     {
-      "emoji": "⏱️",
-      "area": "Jornada",
-      "title": "Odômetro e bateria na saída e no fim",
-      "body": "também pela gaveta lateral e pelo painel rápido; acertam o banco de energia"
-     },
-     {
-      "emoji": "⏱️",
-      "area": "Jornada",
-      "title": "Bolinha da energia",
-      "body": "parado e sem passageiro, pergunta a bateria ou se recarregou; segurar cala até amanhã",
-      "platforms": [
-       "android"
-      ]
-     }
-    ],
-    "changed": [
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Leitura do painel num mostrador",
-      "body": "abas Bateria e Consumo, valores prontos com a última e a prevista; um Registrar grava as duas"
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Energia da viagem pelo caixa",
-      "body": "conta a recarga feita no caminho e sai pelo preço do que estava no carro"
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Viagem encerrada pela arte nova",
-      "body": "uma conta só com a meta, quem ainda deve, energia por trecho e paradas na hora real",
-      "highlight": true
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Preço da carona pelo custo real",
-      "body": "energia pelo caixa e consumo aprendido no caminho; Planejar a volta com isso"
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Onde recarregar no caminho",
-      "body": "com pouca bateria, o carregador aberto quando você passa e o mais barato primeiro"
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Velocímetro e a próxima parada",
-      "body": "no Acompanhar, a velocidade no canto; chips com a próxima parada, energia em % e kWh"
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Gráfico da energia completo",
-      "body": "velocidade, séries, zoom com dois dedos, a viagem anterior e Velocidade × consumo"
-     }
-    ],
-    "fixed": []
-   },
-   "new": [
-    "Recarga e abastecimento na viagem: kWh ou litros, valor e onde; a bateria de depois vira leitura no mesmo km",
-    "Carona na meta: a carona encerrada soma o que sobrou no dia em que começou; vinculada conta pela jornada",
-    "Pedágios do caminho na encerrada: as praças por onde o GPS passou, com Paguei e Não paguei",
-    "Não viajou na encerrada: ao lado do Recebi; sai do a receber e fica riscado, com toque longo para desfazer",
-    "Recarregou em…?: a bateria subiu sem recarga lançada; o Didur Driver acha a parada pelo GPS e propõe lançar",
-    "Energia gasta sobre a altitude: na encerrada, o gasto ao longo do caminho com o relevo; o dedo anda no mapa",
-    "Quem não embarcou, no Encerrar: sem Embarcou e sem pagar vira pergunta antes do resumo: Não veio ou Veio",
-    "Para a próxima: na encerrada, o que a viagem ensinou: atraso, onde recarregar e a sobra por passageiro",
-    "Consumo aprendido por trecho: a chegada prevista usa o que as viagens anteriores gastaram no mesmo caminho",
-    "Meus carregadores: a recarga na rua salva o carregador com o preço pago; lista e detalhe a partir de Recargas",
-    "Banco de energia: o que está no carro, o preço médio e o que entrou e saiu; Li a bateria e Recarreguei num toque",
-    "Plano de energia: onde parar, quanto pôr e com quanto chega; mais barato ou menos paradas, alvo de 10 a 30%",
-    "Chovendo na leitura do painel: marcado pelo clima do lugar; a leitura grava altitude e velocidade junto",
-    "Widget Caixa da energia no Início: o que está no carro, o preço médio e a última recarga; toque abre o banco",
-    "Odômetro e bateria na saída e no fim: também pela gaveta lateral e pelo painel rápido; acertam o banco de energia",
-    "Bolinha da energia: parado e sem passageiro, pergunta a bateria ou se recarregou; segurar cala até amanhã"
-   ],
-   "changed": [
-    "Leitura do painel num mostrador: abas Bateria e Consumo, valores prontos com a última e a prevista; um Registrar grava as duas",
-    "Energia da viagem pelo caixa: conta a recarga feita no caminho e sai pelo preço do que estava no carro",
-    "Viagem encerrada pela arte nova: uma conta só com a meta, quem ainda deve, energia por trecho e paradas na hora real",
-    "Preço da carona pelo custo real: energia pelo caixa e consumo aprendido no caminho; Planejar a volta com isso",
-    "Onde recarregar no caminho: com pouca bateria, o carregador aberto quando você passa e o mais barato primeiro",
-    "Velocímetro e a próxima parada: no Acompanhar, a velocidade no canto; chips com a próxima parada, energia em % e kWh",
-    "Gráfico da energia completo: velocidade, séries, zoom com dois dedos, a viagem anterior e Velocidade × consumo"
-   ],
-   "fixed": []
   }
  ]
 }
