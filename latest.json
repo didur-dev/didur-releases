@@ -1,15 +1,143 @@
 {
- "version": "2.0.117",
- "build": 717,
+ "version": "2.0.118",
+ "build": 718,
  "minBuild": 696,
- "publishedAt": "2026-11-23T23:45:08-03:00",
+ "publishedAt": "2026-11-25T19:52:01-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/111al7n318slo?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/54nt5jsf26f2g?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:ios:f9e34c550a560ab4546895/releases/3uorrhivodqp8?utm_source=firebase-tools"
  },
  "history": [
+  {
+   "version": "2.0.118",
+   "build": 718,
+   "date": "25/11",
+   "items": {
+    "new": [
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "Seis janelas novas",
+      "body": "Trilho, Régua, Arco, Cápsula, Conversa e Sinal; quem instala começa no Trilho",
+      "highlight": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "Ver a rua em toda oferta",
+      "body": "o relevo e a foto da rua sem depender de ladeira; a rota só é pedida no toque",
+      "highlight": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "Qual filtro deixou Ruim",
+      "body": "a janela diz o filtro, como «Filtro: com parada», mesmo com número bom",
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Grade da janela",
+      "body": "os quatorze estilos lado a lado na mesma oferta; um toque escolhe, Configurar ajusta",
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Desligar só a janela",
+      "body": "a oferta segue lida, falada e guardada no Histórico",
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Rampa da ladeira",
+      "body": "em Avisos e filtros, a partir de quantos % a oferta avisa",
+      "platforms": [
+       "android"
+      ]
+     }
+    ],
+    "changed": [
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "Ladeira que chega tarde",
+      "body": "a janela recomeça a contar quando o aviso chega, e não some com ele",
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "Foto da rua na oferta",
+      "body": "só abre dentro do Didur Driver; nunca leva para o Google Maps por cima da oferta",
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Ver a rua",
+      "body": "Sempre, Só ladeira ou Nunca no lugar da chave; quem tinha desligado fica em Nunca",
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Gaveta, balões e barra lateral",
+      "body": "saem da Janela da análise para uma tela própria",
+      "platforms": [
+       "android"
+      ]
+     }
+    ],
+    "fixed": [
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Chaves que não mudavam na tela",
+      "body": "conta de luz, endereço de casa, início da semana, painel simples e imposto agora respondem na hora"
+     }
+    ]
+   },
+   "new": [
+    "Seis janelas novas: Trilho, Régua, Arco, Cápsula, Conversa e Sinal; quem instala começa no Trilho",
+    "Ver a rua em toda oferta: o relevo e a foto da rua sem depender de ladeira; a rota só é pedida no toque",
+    "Qual filtro deixou Ruim: a janela diz o filtro, como «Filtro: com parada», mesmo com número bom",
+    "Grade da janela: os quatorze estilos lado a lado na mesma oferta; um toque escolhe, Configurar ajusta",
+    "Desligar só a janela: a oferta segue lida, falada e guardada no Histórico",
+    "Rampa da ladeira: em Avisos e filtros, a partir de quantos % a oferta avisa"
+   ],
+   "changed": [
+    "Ladeira que chega tarde: a janela recomeça a contar quando o aviso chega, e não some com ele",
+    "Foto da rua na oferta: só abre dentro do Didur Driver; nunca leva para o Google Maps por cima da oferta",
+    "Ver a rua: Sempre, Só ladeira ou Nunca no lugar da chave; quem tinha desligado fica em Nunca",
+    "Gaveta, balões e barra lateral: saem da Janela da análise para uma tela própria"
+   ],
+   "fixed": [
+    "Chaves que não mudavam na tela: conta de luz, endereço de casa, início da semana, painel simples e imposto agora respondem na hora"
+   ]
+  },
   {
    "version": "2.0.117",
    "build": 717,
@@ -631,31 +759,6 @@
    "changed": [],
    "fixed": [
     "App fechando ao reabrir: sem a localização liberada o tempo todo, o app caía quando o Android religava a jornada sozinho"
-   ]
-  },
-  {
-   "version": "2.0.108",
-   "build": 708,
-   "date": "19/11",
-   "items": {
-    "new": [],
-    "changed": [],
-    "fixed": [
-     {
-      "emoji": "⏱️",
-      "area": "Jornada",
-      "title": "App fechando sozinho",
-      "body": "a bolinha da energia derrubava o app quando ia aparecer, parado na jornada",
-      "platforms": [
-       "android"
-      ]
-     }
-    ]
-   },
-   "new": [],
-   "changed": [],
-   "fixed": [
-    "App fechando sozinho: a bolinha da energia derrubava o app quando ia aparecer, parado na jornada"
    ]
   }
  ]
