@@ -15,3 +15,10 @@ Gerado pelo `scripts/publish-latest.sh` do repositório do app a cada envio — 
 `areas-index.json` lista as regiões (retângulo e arquivo); `areas-<regiao>.json` traz a grade de hexágonos de 300 m
 em terra (bairro oficial do IBGE, município, altitude e desnível pelos tiles Terrarium) e o contorno simplificado de
 cada bairro (malha de bairros do IBGE, Censo 2022). Gerado por `scripts/areas-regiao.sh` do repo do app.
+
+## `areas/br-1/` — municípios do Brasil (fase 110)
+
+Um arquivo por município (`<código IBGE>.json`: limite e bairros, pontos em lat/lng) e o índice `municipios-br.txt`
+(`Nome|UF|código|sul|oeste|norte|leste`). O app baixa só a cidade onde o motorista está. Fontes: IBGE, malha de bairros do Censo
+2022 e limites municipais; em São Paulo, Brasília e Goiânia, os distritos/regiões do IBGE. Gerado por `scripts/areas-brasil.py`
+do app. Pasta nova a cada mudança de formato (`br-2`…): as versões já instaladas continuam lendo a delas.
