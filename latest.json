@@ -1,15 +1,158 @@
 {
- "version": "2.0.119",
- "build": 719,
+ "version": "2.0.120",
+ "build": 720,
  "minBuild": 696,
- "publishedAt": "2026-11-27T10:30:13-03:00",
+ "publishedAt": "2026-11-27T16:50:10-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/5cosq8dct24g0?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/06ofbdthhhov8?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:ios:f9e34c550a560ab4546895/releases/19npu57jkr1a8?utm_source=firebase-tools"
  },
  "history": [
+  {
+   "version": "2.0.120",
+   "build": 720,
+   "date": "27/11",
+   "items": {
+    "new": [
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Avisos do OBD fora do app",
+      "body": "com o Waze na frente, no balão; no Android Auto, como alerta; liga e desliga em Avisos do OBD",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "📜",
+      "area": "Histórico",
+      "title": "Gráfico de energia da corrida",
+      "body": "a potência minuto a minuto em cada etapa, a regeneração e a bateria",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Energia no resumo da viagem",
+      "body": "a bateria ao longo do km, a recarga e o plano contra o que aconteceu",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "O dia em blocos",
+      "body": "a energia das corridas, das buscas e do parado com o ar, e a corrida que mais gastou",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "Oferta pela rota real",
+      "body": "com o OBD, o lucro conta a subida e a descida da rota e avisa quando a corrida deixa sem volta",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "Quando e onde recarregar",
+      "body": "com o OBD, o Início diz se a bateria fecha o turno: em casa à noite ou o carregador e a hora de parar",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "Jornada pelo carro",
+      "body": "com o OBD, o carro ligado com o app de corrida aberto sugere iniciar; desligado há 10 min, pausar",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Falhas e bateria de 12 V",
+      "body": "na tela OBD, os códigos de falha em português e o aviso da 12 V fraca",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "💰",
+      "area": "Lançamentos",
+      "title": "Recarga conferida com o carro",
+      "body": "o kWh do recibo contra o que entrou na bateria, e a perda",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "📊",
+      "area": "Estatísticas",
+      "title": "Frio e calor",
+      "body": "com o OBD, o Início diz quanto a temperatura de hoje pesa no consumo",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "📊",
+      "area": "Estatísticas",
+      "title": "Sua semana ao volante",
+      "body": "segunda às 8h, quanto dava para guardar dirigindo e o que a regeneração devolveu",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "📊",
+      "area": "Estatísticas",
+      "title": "Km do mês",
+      "body": "trabalho × particular, com passageiro e km morto, pelo carro ou GPS; no Imposto e nas Finanças"
+     }
+    ],
+    "changed": [],
+    "fixed": []
+   },
+   "new": [
+    "Avisos do OBD fora do app: com o Waze na frente, no balão; no Android Auto, como alerta; liga e desliga em Avisos do OBD",
+    "Gráfico de energia da corrida: a potência minuto a minuto em cada etapa, a regeneração e a bateria",
+    "Energia no resumo da viagem: a bateria ao longo do km, a recarga e o plano contra o que aconteceu",
+    "O dia em blocos: a energia das corridas, das buscas e do parado com o ar, e a corrida que mais gastou",
+    "Oferta pela rota real: com o OBD, o lucro conta a subida e a descida da rota e avisa quando a corrida deixa sem volta",
+    "Quando e onde recarregar: com o OBD, o Início diz se a bateria fecha o turno: em casa à noite ou o carregador e a hora de parar",
+    "Jornada pelo carro: com o OBD, o carro ligado com o app de corrida aberto sugere iniciar; desligado há 10 min, pausar",
+    "Falhas e bateria de 12 V: na tela OBD, os códigos de falha em português e o aviso da 12 V fraca",
+    "Recarga conferida com o carro: o kWh do recibo contra o que entrou na bateria, e a perda",
+    "Frio e calor: com o OBD, o Início diz quanto a temperatura de hoje pesa no consumo",
+    "Sua semana ao volante: segunda às 8h, quanto dava para guardar dirigindo e o que a regeneração devolveu",
+    "Km do mês: trabalho × particular, com passageiro e km morto, pelo carro ou GPS; no Imposto e nas Finanças"
+   ],
+   "changed": [],
+   "fixed": []
+  },
   {
    "version": "2.0.119",
    "build": 719,
@@ -948,71 +1091,6 @@
    "fixed": [
     "Viagem planejada com a previsão: o detalhe mostra a saída marcada, a distância e o tempo da rota, não 0 km e as horas desde a importação",
     "Viagem: ponto novo já marcado: criado no Onde sobe ou Onde desce de um passageiro, o ponto fica escolhido mesmo no meio da rota"
-   ]
-  },
-  {
-   "version": "2.0.110",
-   "build": 710,
-   "date": "19/11",
-   "items": {
-    "new": [],
-    "changed": [
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Não fiz na gaveta",
-      "body": "o cartão da corrida em andamento tem Não fiz e, com passageiro, Encerrar",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "⏱️",
-      "area": "Jornada",
-      "title": "Confirmar ganho saiu",
-      "body": "toda corrida detectada já entra confirmada; aceite errado se desfaz no Não fiz"
-     }
-    ],
-    "fixed": [
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Subida e chegada prevista",
-      "body": "a subida conta daqui até a parada, sem o sobe-e-desce do relevo; acabou o \"chega com 0%\" no fim da viagem"
-     },
-     {
-      "emoji": "⏱️",
-      "area": "Jornada",
-      "title": "Bolinha da energia",
-      "body": "sem leitura no dia, pergunta \"Bateria agora?\"",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Custo real",
-      "body": "a meta que já paga as contas não aparece como \"para casa\"; laranja se não cobre o carro"
-     },
-     {
-      "emoji": "🎯",
-      "area": "Metas",
-      "title": "Corrida aceita fora da meta",
-      "body": "a corrida detectada entra sempre na meta, e as que ficaram pendentes passam a contar"
-     }
-    ]
-   },
-   "new": [],
-   "changed": [
-    "Não fiz na gaveta: o cartão da corrida em andamento tem Não fiz e, com passageiro, Encerrar",
-    "Confirmar ganho saiu: toda corrida detectada já entra confirmada; aceite errado se desfaz no Não fiz"
-   ],
-   "fixed": [
-    "Subida e chegada prevista: a subida conta daqui até a parada, sem o sobe-e-desce do relevo; acabou o \"chega com 0%\" no fim da viagem",
-    "Bolinha da energia: sem leitura no dia, pergunta \"Bateria agora?\"",
-    "Custo real: a meta que já paga as contas não aparece como \"para casa\"; laranja se não cobre o carro",
-    "Corrida aceita fora da meta: a corrida detectada entra sempre na meta, e as que ficaram pendentes passam a contar"
    ]
   }
  ]
