@@ -1,15 +1,294 @@
 {
- "version": "2.0.118",
- "build": 718,
+ "version": "2.0.119",
+ "build": 719,
  "minBuild": 696,
- "publishedAt": "2026-11-25T19:52:01-03:00",
+ "publishedAt": "2026-11-27T10:30:13-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/54nt5jsf26f2g?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/5cosq8dct24g0?utm_source=firebase-tools"
  },
  "ios": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:ios:f9e34c550a560ab4546895/releases/3uorrhivodqp8?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:ios:f9e34c550a560ab4546895/releases/19npu57jkr1a8?utm_source=firebase-tools"
  },
  "history": [
+  {
+   "version": "2.0.119",
+   "build": 719,
+   "date": "27/11",
+   "items": {
+    "new": [
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Bateria pelo OBD (teste)",
+      "body": "em Depuração, conecta no adaptador ELM327 pareado, mostra bateria e odômetro ao vivo e grava sozinho",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Velocidade ideal na viagem",
+      "body": "ao lado do velocímetro, até quantos km/h chega ao destino com a reserva, pelo consumo do OBD",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "OBD conecta sozinho",
+      "body": "ao iniciar a jornada ou a viagem; escolha o carro (GAC Aion UT/Y Plus) e a bateria vem pronta",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Painel do carro",
+      "body": "toque no velocímetro da viagem: bateria e energia (ou km/L no combustão), gasto e consumo por velocidade",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "Energia exata pelo carro",
+      "body": "com o OBD, o gasto, o consumo real e a regeneração da jornada vêm do contador do carro",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "📜",
+      "area": "Histórico",
+      "title": "Energia de cada corrida",
+      "body": "até o passageiro, esperando e com ele, em kWh e R$; o lucro real usa o medido",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🧩",
+      "area": "Painel rápido",
+      "title": "Gasto da corrida",
+      "body": "ao fim da corrida, quanto ela gastou de energia, medido pelo carro",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "💰",
+      "area": "Lançamentos",
+      "title": "Recarga lançada sozinha",
+      "body": "o carro diz os kWh; marque no Início se foi em casa, na rua ou grátis",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "Parado com o ar",
+      "body": "no fim da jornada, quanto o carro gastou parado entre as corridas",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Avisos ao vivo na viagem",
+      "body": "parado gastando, acima da ideal, descida, arrancada, trecho pesado, bateria e recarga",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Gráficos da viagem pelo OBD",
+      "body": "a bateria (ou o tanque) ao longo do km, a potência e o parado",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "Km pelo carro",
+      "body": "com o OBD, os km da jornada, da corrida e o km morto vêm das rodas do carro; o GPS fica de reserva",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Tela Carregadores",
+      "body": "mapa e lista dos seus e dos carregadores perto, com filtros; em viagem, só os da rota"
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Plano de energia na viagem planejada",
+      "body": "antes de sair, com quanto sair, os carregadores da rota e Pôr no plano"
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Aviso na véspera da viagem",
+      "body": "à noite, até quanto carregar, quanto falta e o custo na tarifa de casa mais barata"
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Carregadores no mapa da viagem",
+      "body": "o botão Carregadores mostra os à frente; o pino diz quando chega e com quanto"
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Atalhos para os carregadores",
+      "body": "na gaveta (bloco Energia), no painel do carro, em Custos do veículo e no widget do Início"
+     }
+    ],
+    "changed": [
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Velocímetro com o gasto",
+      "body": "com o OBD, o velocímetro da viagem mostra a potência e o consumo de agora e da viagem",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Velocidade ideal com a serra",
+      "body": "conta a subida e a descida que faltam até o destino, com o gasto do relevo aprendido no OBD",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Gráfico da viagem com a potência",
+      "body": "com o OBD, a potência ao longo do km e quanto a descida devolveu",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "Oferta com o consumo real",
+      "body": "com o OBD, o lucro usa o seu consumo dos últimos dias e os minutos parados",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Tela OBD a cada segundo",
+      "body": "aberta, atualiza a cada 1 s; o carro desligado é chamado a cada 5 min",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "Consumo digitado vence",
+      "body": "o medido pelo carro fica ao lado, com Usar o medido",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🧩",
+      "area": "Painel rápido",
+      "title": "Selo OBD na gaveta",
+      "body": "a oferta analisada com o seu consumo real mostra o selo junto do lucro",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Consumo da jornada no mapa",
+      "body": "o medido pelo carro aparece ao lado, com Usar o medido",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Plano de energia sempre",
+      "body": "sem parada no meio sai do mesmo jeito, com a bateria do OBD e os carregadores à frente"
+     }
+    ],
+    "fixed": []
+   },
+   "new": [
+    "Bateria pelo OBD (teste): em Depuração, conecta no adaptador ELM327 pareado, mostra bateria e odômetro ao vivo e grava sozinho",
+    "Velocidade ideal na viagem: ao lado do velocímetro, até quantos km/h chega ao destino com a reserva, pelo consumo do OBD",
+    "OBD conecta sozinho: ao iniciar a jornada ou a viagem; escolha o carro (GAC Aion UT/Y Plus) e a bateria vem pronta",
+    "Painel do carro: toque no velocímetro da viagem: bateria e energia (ou km/L no combustão), gasto e consumo por velocidade",
+    "Energia exata pelo carro: com o OBD, o gasto, o consumo real e a regeneração da jornada vêm do contador do carro",
+    "Energia de cada corrida: até o passageiro, esperando e com ele, em kWh e R$; o lucro real usa o medido",
+    "Gasto da corrida: ao fim da corrida, quanto ela gastou de energia, medido pelo carro",
+    "Recarga lançada sozinha: o carro diz os kWh; marque no Início se foi em casa, na rua ou grátis",
+    "Parado com o ar: no fim da jornada, quanto o carro gastou parado entre as corridas",
+    "Avisos ao vivo na viagem: parado gastando, acima da ideal, descida, arrancada, trecho pesado, bateria e recarga",
+    "Gráficos da viagem pelo OBD: a bateria (ou o tanque) ao longo do km, a potência e o parado",
+    "Km pelo carro: com o OBD, os km da jornada, da corrida e o km morto vêm das rodas do carro; o GPS fica de reserva",
+    "Tela Carregadores: mapa e lista dos seus e dos carregadores perto, com filtros; em viagem, só os da rota",
+    "Plano de energia na viagem planejada: antes de sair, com quanto sair, os carregadores da rota e Pôr no plano",
+    "Aviso na véspera da viagem: à noite, até quanto carregar, quanto falta e o custo na tarifa de casa mais barata",
+    "Carregadores no mapa da viagem: o botão Carregadores mostra os à frente; o pino diz quando chega e com quanto",
+    "Atalhos para os carregadores: na gaveta (bloco Energia), no painel do carro, em Custos do veículo e no widget do Início"
+   ],
+   "changed": [
+    "Velocímetro com o gasto: com o OBD, o velocímetro da viagem mostra a potência e o consumo de agora e da viagem",
+    "Velocidade ideal com a serra: conta a subida e a descida que faltam até o destino, com o gasto do relevo aprendido no OBD",
+    "Gráfico da viagem com a potência: com o OBD, a potência ao longo do km e quanto a descida devolveu",
+    "Oferta com o consumo real: com o OBD, o lucro usa o seu consumo dos últimos dias e os minutos parados",
+    "Tela OBD a cada segundo: aberta, atualiza a cada 1 s; o carro desligado é chamado a cada 5 min",
+    "Consumo digitado vence: o medido pelo carro fica ao lado, com Usar o medido",
+    "Selo OBD na gaveta: a oferta analisada com o seu consumo real mostra o selo junto do lucro",
+    "Consumo da jornada no mapa: o medido pelo carro aparece ao lado, com Usar o medido",
+    "Plano de energia sempre: sem parada no meio sai do mesmo jeito, com a bateria do OBD e os carregadores à frente"
+   ],
+   "fixed": []
+  },
   {
    "version": "2.0.118",
    "build": 718,
@@ -734,31 +1013,6 @@
     "Bolinha da energia: sem leitura no dia, pergunta \"Bateria agora?\"",
     "Custo real: a meta que já paga as contas não aparece como \"para casa\"; laranja se não cobre o carro",
     "Corrida aceita fora da meta: a corrida detectada entra sempre na meta, e as que ficaram pendentes passam a contar"
-   ]
-  },
-  {
-   "version": "2.0.109",
-   "build": 709,
-   "date": "19/11",
-   "items": {
-    "new": [],
-    "changed": [],
-    "fixed": [
-     {
-      "emoji": "⏱️",
-      "area": "Jornada",
-      "title": "App fechando ao reabrir",
-      "body": "sem a localização liberada o tempo todo, o app caía quando o Android religava a jornada sozinho",
-      "platforms": [
-       "android"
-      ]
-     }
-    ]
-   },
-   "new": [],
-   "changed": [],
-   "fixed": [
-    "App fechando ao reabrir: sem a localização liberada o tempo todo, o app caía quando o Android religava a jornada sozinho"
    ]
   }
  ]
