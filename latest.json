@@ -1,8 +1,8 @@
 {
  "version": "2.0.120",
  "build": 720,
- "minBuild": 696,
- "publishedAt": "2026-11-27T16:50:10-03:00",
+ "minBuild": 710,
+ "publishedAt": "2026-12-01T20:59:04-03:00",
  "android": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/06ofbdthhhov8?utm_source=firebase-tools"
  },
