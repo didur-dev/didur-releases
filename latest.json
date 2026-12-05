@@ -2,12 +2,12 @@
  "version": "2.0.123",
  "build": 723,
  "minBuild": 710,
- "publishedAt": "2026-12-05T01:45:18-03:00",
+ "publishedAt": "2026-12-05T09:59:18-03:00",
  "android": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/7lv41f7e47hig?utm_source=firebase-tools"
  },
  "ios": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:ios:f9e34c550a560ab4546895/releases/19npu57jkr1a8?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:ios:f9e34c550a560ab4546895/releases/71k85a9nbqds8?utm_source=firebase-tools"
  },
  "history": [
   {
