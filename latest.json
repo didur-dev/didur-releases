@@ -1,15 +1,140 @@
 {
- "version": "2.0.121",
- "build": 721,
+ "version": "2.0.123",
+ "build": 723,
  "minBuild": 710,
- "publishedAt": "2026-12-04T15:03:43-03:00",
+ "publishedAt": "2026-12-05T01:45:18-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/1rh79pl6v5juo?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/7lv41f7e47hig?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:ios:f9e34c550a560ab4546895/releases/19npu57jkr1a8?utm_source=firebase-tools"
  },
  "history": [
+  {
+   "version": "2.0.123",
+   "build": 723,
+   "date": "05/12",
+   "items": {
+    "new": [
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Comunidade no WhatsApp e no Telegram",
+      "body": "o Ajuda e suporte e as Novidades levam aos grupos de dúvidas e de avisos"
+     },
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Assinar sem a Play",
+      "body": "na versão direta, Básico, Pro e Ultra no cartão; o app avisa quando o pagamento entra",
+      "highlight": true,
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Já assinei",
+      "body": "a assinatura feita pelo site entra na sua conta pelo código do pedido",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     }
+    ],
+    "changed": [
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "Aviso do Ultra",
+      "body": "recusa, automações e Shizuku mostram o que vem no Ultra e o teste de 7 dias sem cartão",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     }
+    ],
+    "fixed": []
+   },
+   "new": [
+    "Comunidade no WhatsApp e no Telegram: o Ajuda e suporte e as Novidades levam aos grupos de dúvidas e de avisos",
+    "Assinar sem a Play: na versão direta, Básico, Pro e Ultra no cartão; o app avisa quando o pagamento entra",
+    "Já assinei: a assinatura feita pelo site entra na sua conta pelo código do pedido"
+   ],
+   "changed": [
+    "Aviso do Ultra: recusa, automações e Shizuku mostram o que vem no Ultra e o teste de 7 dias sem cartão"
+   ],
+   "fixed": []
+  },
+  {
+   "version": "2.0.122",
+   "build": 722,
+   "date": "04/12",
+   "items": {
+    "new": [
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Plano Básico",
+      "body": "leitura sem limite por R$ 6,99/mês, num celular por vez, 7 dias grátis"
+     },
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Convite com imagem",
+      "body": "o Compartilhar manda o convite com seu código e o QR do link"
+     }
+    ],
+    "changed": [
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Modo básico agora é Modo leve",
+      "body": "o modo para celular fraco mudou de nome, para não confundir com o plano Básico"
+     },
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Indique e ganhe por etapa",
+      "body": "amigo entrou +1 dia, assinou o Básico +3, o Pro +6"
+     },
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "Recusa automática no Ultra",
+      "body": "na versão direta, recusa, automações e Shizuku passam a ser do Ultra; o teste de 7 dias é Ultra",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "OBD no Pro",
+      "body": "a leitura do carro pelo adaptador OBD passa a ser do Pro e do Ultra",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     }
+    ],
+    "fixed": []
+   },
+   "new": [
+    "Plano Básico: leitura sem limite por R$ 6,99/mês, num celular por vez, 7 dias grátis",
+    "Convite com imagem: o Compartilhar manda o convite com seu código e o QR do link"
+   ],
+   "changed": [
+    "Modo básico agora é Modo leve: o modo para celular fraco mudou de nome, para não confundir com o plano Básico",
+    "Indique e ganhe por etapa: amigo entrou +1 dia, assinou o Básico +3, o Pro +6",
+    "Recusa automática no Ultra: na versão direta, recusa, automações e Shizuku passam a ser do Ultra; o teste de 7 dias é Ultra",
+    "OBD no Pro: a leitura do carro pelo adaptador OBD passa a ser do Pro e do Ultra"
+   ],
+   "fixed": []
+  },
   {
    "version": "2.0.121",
    "build": 721,
@@ -1074,105 +1199,6 @@
    "changed": [],
    "fixed": [
     "Link do Google Maps sem coordenada: o link do Compartilhar colado na parada busca pelo endereço escrito nele"
-   ]
-  },
-  {
-   "version": "2.0.113",
-   "build": 713,
-   "date": "20/11",
-   "items": {
-    "new": [
-     {
-      "emoji": "💰",
-      "area": "Lançamentos",
-      "title": "Tarifas de casa",
-      "body": "normal, horário reduzido, com 50%; a recarga em casa vem com a tarifa da hora",
-      "highlight": true
-     },
-     {
-      "emoji": "⏱️",
-      "area": "Jornada",
-      "title": "Mensagem Confirmar particular",
-      "body": "embarque, destino, valor, pagamento no embarque, Pix e as malas"
-     }
-    ],
-    "changed": [
-     {
-      "emoji": "⏱️",
-      "area": "Jornada",
-      "title": "Mensagens com o lugar em duas linhas",
-      "body": "embarque e desembarque com o nome em negrito e o endereço embaixo"
-     },
-     {
-      "emoji": "⏱️",
-      "area": "Jornada",
-      "title": "Mensagens prontas só as novas",
-      "body": "as 6 antigas sem emoji saem; a que você editou fica"
-     }
-    ],
-    "fixed": [
-     {
-      "emoji": "💰",
-      "area": "Lançamentos",
-      "title": "Recarga de hoje",
-      "body": "lançada de manhã, aparece na hora em Recargas e no Início, não só ao meio-dia"
-     }
-    ]
-   },
-   "new": [
-    "Tarifas de casa: normal, horário reduzido, com 50%; a recarga em casa vem com a tarifa da hora",
-    "Mensagem Confirmar particular: embarque, destino, valor, pagamento no embarque, Pix e as malas"
-   ],
-   "changed": [
-    "Mensagens com o lugar em duas linhas: embarque e desembarque com o nome em negrito e o endereço embaixo",
-    "Mensagens prontas só as novas: as 6 antigas sem emoji saem; a que você editou fica"
-   ],
-   "fixed": [
-    "Recarga de hoje: lançada de manhã, aparece na hora em Recargas e no Início, não só ao meio-dia"
-   ]
-  },
-  {
-   "version": "2.0.112",
-   "build": 712,
-   "date": "19/11",
-   "items": {
-    "new": [],
-    "changed": [
-     {
-      "emoji": "⏱️",
-      "area": "Jornada",
-      "title": "Botão das mensagens prontas arrastável",
-      "body": "no chat da Uber, da 99 e do BlaBlaCar ele não tapa mais as mensagens; fica onde você deixar",
-      "platforms": [
-       "android"
-      ]
-     }
-    ],
-    "fixed": [
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "99: borda do radar na largura do card",
-      "body": "no moto a borda parava no meio do card; agora vai de lado a lado",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🎯",
-      "area": "Metas",
-      "title": "Folga sem o Primeiro uso",
-      "body": "o dia de folga marcada não faz mais o Início achar que você está sem meta"
-     }
-    ]
-   },
-   "new": [],
-   "changed": [
-    "Botão das mensagens prontas arrastável: no chat da Uber, da 99 e do BlaBlaCar ele não tapa mais as mensagens; fica onde você deixar"
-   ],
-   "fixed": [
-    "99: borda do radar na largura do card: no moto a borda parava no meio do card; agora vai de lado a lado",
-    "Folga sem o Primeiro uso: o dia de folga marcada não faz mais o Início achar que você está sem meta"
    ]
   }
  ]
