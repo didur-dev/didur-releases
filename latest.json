@@ -1,15 +1,55 @@
 {
- "version": "2.0.123",
- "build": 723,
+ "version": "2.0.124",
+ "build": 724,
  "minBuild": 710,
- "publishedAt": "2026-12-05T09:59:18-03:00",
+ "publishedAt": "2026-12-07T09:20:53-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/7lv41f7e47hig?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/1iv4u8duh6uso?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:ios:f9e34c550a560ab4546895/releases/71k85a9nbqds8?utm_source=firebase-tools"
  },
  "history": [
+  {
+   "version": "2.0.124",
+   "build": 724,
+   "date": "07/12",
+   "items": {
+    "new": [
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Relatar e sugerir pelo app",
+      "body": "problema com print e log ou ideia; a resposta volta em Meus relatos, com aviso",
+      "highlight": true
+     },
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Sugestões da comunidade",
+      "body": "vote nas ideias que a equipe publicou; quem votou é avisado quando sair"
+     }
+    ],
+    "changed": [],
+    "fixed": [
+     {
+      "emoji": "📲",
+      "area": "App",
+      "title": "Conta, sync e planos de volta",
+      "body": "o endereço do servidor mudou; atualize para entrar, sincronizar e assinar de novo",
+      "highlight": true
+     }
+    ]
+   },
+   "new": [
+    "Relatar e sugerir pelo app: problema com print e log ou ideia; a resposta volta em Meus relatos, com aviso",
+    "Sugestões da comunidade: vote nas ideias que a equipe publicou; quem votou é avisado quando sair"
+   ],
+   "changed": [],
+   "fixed": [
+    "Conta, sync e planos de volta: o endereço do servidor mudou; atualize para entrar, sincronizar e assinar de novo"
+   ]
+  },
   {
    "version": "2.0.123",
    "build": 723,
@@ -1177,28 +1217,6 @@
    ],
    "fixed": [
     "Chat da 99: abrir o chat não marca mais a chegada no embarque (a frase rápida enganava)."
-   ]
-  },
-  {
-   "version": "2.0.114",
-   "build": 714,
-   "date": "20/11",
-   "items": {
-    "new": [],
-    "changed": [],
-    "fixed": [
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Link do Google Maps sem coordenada",
-      "body": "o link do Compartilhar colado na parada busca pelo endereço escrito nele"
-     }
-    ]
-   },
-   "new": [],
-   "changed": [],
-   "fixed": [
-    "Link do Google Maps sem coordenada: o link do Compartilhar colado na parada busca pelo endereço escrito nele"
    ]
   }
  ]
