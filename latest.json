@@ -1,15 +1,44 @@
 {
- "version": "2.0.125",
- "build": 725,
+ "version": "2.0.126",
+ "build": 726,
  "minBuild": 724,
- "publishedAt": "2026-12-09T06:44:12-03:00",
+ "publishedAt": "2026-12-09T19:12:51-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/0mac4r3jguufg?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/5vacfih1vnbt0?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:ios:f9e34c550a560ab4546895/releases/069r9ohiibsso?utm_source=firebase-tools"
  },
  "history": [
+  {
+   "version": "2.0.126",
+   "build": 726,
+   "date": "09/12",
+   "items": {
+    "new": [],
+    "changed": [],
+    "fixed": [
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "99: card novo com contagem",
+      "body": "o botão \"Tentando encontrar\" não entra mais no endereço de destino"
+     },
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "99: distância sem vírgula",
+      "body": "\"13 4 km\" lido na lista Solicitações volta a ser 13,4 km, não 4 km"
+     }
+    ]
+   },
+   "new": [],
+   "changed": [],
+   "fixed": [
+    "99: card novo com contagem: o botão \"Tentando encontrar\" não entra mais no endereço de destino",
+    "99: distância sem vírgula: \"13 4 km\" lido na lista Solicitações volta a ser 13,4 km, não 4 km"
+   ]
+  },
   {
    "version": "2.0.125",
    "build": 725,
@@ -1119,202 +1148,6 @@
    "changed": [],
    "fixed": [
     "Motivo do nível anterior: trocar de Evitar para Complicado não deixa mais o motivo velho na marcação"
-   ]
-  },
-  {
-   "version": "2.0.116",
-   "build": 716,
-   "date": "23/11",
-   "items": {
-    "new": [
-     {
-      "emoji": "🔊",
-      "area": "Voz e alertas",
-      "title": "Android Auto: balões do flutuante no carro",
-      "body": "Parado, ritmo da meta, pausa e recusa que falhou também no carro, com emoji e imagem.",
-      "highlight": true,
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🔊",
-      "area": "Voz e alertas",
-      "title": "Android Auto: bateria do elétrico",
-      "body": "Parado, o carro mostra quantos km ainda dá e se volta para casa ou precisa recarregar.",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Barra lateral em quatro modelos",
-      "body": "em Janela da análise você escolhe Clássica, Colada, Fita ou Peça única, com a legenda das cores",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "⏱️",
-      "area": "Jornada",
-      "title": "Editar carregador",
-      "body": "o lápis no detalhe corrige nome, preços, tomadas e horário; um recibo novo não desfaz"
-     }
-    ],
-    "changed": [
-     {
-      "emoji": "⏱️",
-      "area": "Jornada",
-      "title": "Viagem: atraso muda a hora",
-      "body": "cada parada que falta mostra a hora prevista e a combinada ao lado; a mensagem avisa a prevista"
-     },
-     {
-      "emoji": "⏱️",
-      "area": "Jornada",
-      "title": "Viagem: folha do passageiro",
-      "body": "Salvar no topo; o X de dentro volta, e o telefone copiado entra com Colar."
-     },
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Radar da 99 com R$/km",
-      "body": "o R$/km entra embaixo do R$/min; em Captura › Radar da 99 você marca quais números aparecem (minuto, hora, km)",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Números do radar longe do mapa",
-      "body": "o número de cima termina antes do botão do mapa da 99",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Morro provável",
-      "body": "a rua no plano ao pé do morro não avisa mais; o ponto precisa estar acima do pé"
-     },
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Barra lateral colada na borda",
-      "body": "uma fita fina na beira da tela e uma bandeira com o que falta e o ritmo, que sobe com você",
-      "platforms": [
-       "android"
-      ]
-     }
-    ],
-    "fixed": [
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "99: oferta da lista Solicitações",
-      "body": "volta a ser lida com o Buscando na barra de baixo",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Trânsito da viagem",
-      "body": "a chegada conta da hora da consulta e some depois de 10 min"
-     },
-     {
-      "emoji": "💰",
-      "area": "Lançamentos",
-      "title": "Nota fiscal do Paraná",
-      "body": "A nota que ficava em Notas a completar vira gasto; as guardadas completam sozinhas."
-     },
-     {
-      "emoji": "💰",
-      "area": "Lançamentos",
-      "title": "Nota fiscal na viagem",
-      "body": "O abastecimento entra com os litros, e Lançar de novo apaga o que a nota lançou."
-     },
-     {
-      "emoji": "💰",
-      "area": "Lançamentos",
-      "title": "Recibo fotografado de lado",
-      "body": "A foto da galeria é endireitada antes da leitura do texto.",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Borda do radar da 99 inteira",
-      "body": "a borda vai de um lado ao outro do card; no celular ela parava antes do lado direito",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "99: aceite com os números certos",
-      "body": "o card sumindo depois do Aceitar não vira mais uma oferta nova com tempo e km errados",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Uber com preço dinâmico",
-      "body": "a corrida fecha sozinha também com \"Próxima viagem: +R$\" no lugar da busca",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Endereço sem cidade",
-      "body": "o aviso de lugar procura o endereço perto de você, não em outro estado",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "⏱️",
-      "area": "Jornada",
-      "title": "Virada do dia",
-      "body": "a jornada aberta antes das 4h fecha na virada e outra começa; a meta de hoje conta a manhã"
-     }
-    ]
-   },
-   "new": [
-    "Android Auto: balões do flutuante no carro: Parado, ritmo da meta, pausa e recusa que falhou também no carro, com emoji e imagem.",
-    "Android Auto: bateria do elétrico: Parado, o carro mostra quantos km ainda dá e se volta para casa ou precisa recarregar.",
-    "Barra lateral em quatro modelos: em Janela da análise você escolhe Clássica, Colada, Fita ou Peça única, com a legenda das cores",
-    "Editar carregador: o lápis no detalhe corrige nome, preços, tomadas e horário; um recibo novo não desfaz"
-   ],
-   "changed": [
-    "Viagem: atraso muda a hora: cada parada que falta mostra a hora prevista e a combinada ao lado; a mensagem avisa a prevista",
-    "Viagem: folha do passageiro: Salvar no topo; o X de dentro volta, e o telefone copiado entra com Colar.",
-    "Radar da 99 com R$/km: o R$/km entra embaixo do R$/min; em Captura › Radar da 99 você marca quais números aparecem (minuto, hora, km)",
-    "Números do radar longe do mapa: o número de cima termina antes do botão do mapa da 99",
-    "Morro provável: a rua no plano ao pé do morro não avisa mais; o ponto precisa estar acima do pé",
-    "Barra lateral colada na borda: uma fita fina na beira da tela e uma bandeira com o que falta e o ritmo, que sobe com você"
-   ],
-   "fixed": [
-    "99: oferta da lista Solicitações: volta a ser lida com o Buscando na barra de baixo",
-    "Trânsito da viagem: a chegada conta da hora da consulta e some depois de 10 min",
-    "Nota fiscal do Paraná: A nota que ficava em Notas a completar vira gasto; as guardadas completam sozinhas.",
-    "Nota fiscal na viagem: O abastecimento entra com os litros, e Lançar de novo apaga o que a nota lançou.",
-    "Recibo fotografado de lado: A foto da galeria é endireitada antes da leitura do texto.",
-    "Borda do radar da 99 inteira: a borda vai de um lado ao outro do card; no celular ela parava antes do lado direito",
-    "99: aceite com os números certos: o card sumindo depois do Aceitar não vira mais uma oferta nova com tempo e km errados",
-    "Uber com preço dinâmico: a corrida fecha sozinha também com \"Próxima viagem: +R$\" no lugar da busca",
-    "Endereço sem cidade: o aviso de lugar procura o endereço perto de você, não em outro estado",
-    "Virada do dia: a jornada aberta antes das 4h fecha na virada e outra começa; a meta de hoje conta a manhã"
    ]
   }
  ]
