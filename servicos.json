@@ -1,0 +1,8 @@
+{
+  "versao": 1,
+  "_leia": "Servidores do app (#724). rota: os de OSRM, na ordem de tentativa; o app soma os públicos no fim como reserva. Trocar aqui chega ao app em até 1 dia, sem versão nova.",
+  "rota": [
+    "https://router.project-osrm.org",
+    "https://routing.openstreetmap.de/routed-car"
+  ]
+}
