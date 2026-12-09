@@ -1,15 +1,188 @@
 {
- "version": "2.0.124",
- "build": 724,
+ "version": "2.0.125",
+ "build": 725,
  "minBuild": 724,
- "publishedAt": "2026-12-07T11:06:06-03:00",
+ "publishedAt": "2026-12-09T06:44:12-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/1iv4u8duh6uso?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/0mac4r3jguufg?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:ios:f9e34c550a560ab4546895/releases/069r9ohiibsso?utm_source=firebase-tools"
  },
  "history": [
+  {
+   "version": "2.0.125",
+   "build": 725,
+   "date": "09/12",
+   "items": {
+    "new": [
+     {
+      "emoji": "🎯",
+      "area": "Metas",
+      "title": "Meta do Uber pelo Didur Fin",
+      "body": "com o Fin ligado, o card usa o alvo do mês que o ciclo fecha; extra muda nos dois"
+     },
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "Jornada ao vivo no Didur Fin",
+      "body": "a jornada em curso e as encerradas aparecem no Fin novo, com ganhos por app"
+     },
+     {
+      "emoji": "📜",
+      "area": "Histórico",
+      "title": "kWh de cada conta nas Recargas",
+      "body": "o cabeçalho da conta de luz mostra os kWh junto do valor"
+     },
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Carro (OBD) na versão da Play",
+      "body": "adaptador, carro e gravação numa tela própria, em Jornada e viagens",
+      "highlight": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "📲",
+      "area": "App",
+      "title": "Sino do Início com as notificações",
+      "body": "o que o app avisou fica guardado 30 dias; o que pede ação fica no alto até resolver",
+      "highlight": true
+     },
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "Janela Motivo",
+      "body": "a classe e o que a decidiu, com R$/km, R$/hora e a busca cada um na sua régua",
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🎯",
+      "area": "Metas",
+      "title": "Semana ao volante em litros",
+      "body": "no carro a combustão, o que dava para guardar em R$ e litros e a média em km/L",
+      "platforms": [
+       "android"
+      ]
+     }
+    ],
+    "changed": [
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "Regular em todo lugar",
+      "body": "card da oferta, notificação e Voz dizem Regular, como o Histórico e a gaveta"
+     },
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Bluetooth só ao conectar",
+      "body": "a permissão do adaptador é pedida no toque em Conectar, nunca antes",
+      "platforms": [
+       "android"
+      ]
+     }
+    ],
+    "fixed": [
+     {
+      "emoji": "🧩",
+      "area": "Painel rápido",
+      "title": "Gaveta: limiares do Motor inteiros",
+      "body": "Mínimo, Boa e Ótima não se sobrepõem; a unidade fica embaixo do valor"
+     },
+     {
+      "emoji": "🧩",
+      "area": "Painel rápido",
+      "title": "Gaveta: linha do lucro sem corte",
+      "body": "na gaveta estreita o custo e o km morto aparecem na forma curta"
+     },
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "Nota do passageiro com duas casas",
+      "body": "card, painel e gaveta mostram 4,95 como o Histórico, e não 5,0"
+     },
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Filtros com vírgula na lista",
+      "body": "os valores aparecem como R$ 20,00 e 0,95, e não 20.0 e 0.95"
+     },
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Busca acha tarifas e carregadores",
+      "body": "tarifa, horário reduzido, carregadores e bateria levam a Custos do veículo"
+     },
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Estado do Shizuku no índice",
+      "body": "a linha mostra se está conectado, desligado ou sem permissão",
+      "direct": true,
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Carregadores com o nome do posto",
+      "body": "os da OnCharge mostram o nome em vez do código do aparelho"
+     },
+     {
+      "emoji": "💰",
+      "area": "Lançamentos",
+      "title": "Recarga que não houve, pelo OBD",
+      "body": "dia sem OBD com a bateria igual no fim não pede mais \"Recarregou — onde?\""
+     },
+     {
+      "emoji": "💰",
+      "area": "Lançamentos",
+      "title": "\"Marcar o lugar\" da recarga abre de novo",
+      "body": "no cartão \"Recarregou — onde?\" do Início o toque não abria a folha Casa · Rua · Grátis"
+     },
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "Corrida parada não volta sozinha",
+      "body": "sem etapa nova há mais de 1 h, o app pergunta se ela ainda está em andamento",
+      "platforms": [
+       "android"
+      ]
+     }
+    ]
+   },
+   "new": [
+    "Meta do Uber pelo Didur Fin: com o Fin ligado, o card usa o alvo do mês que o ciclo fecha; extra muda nos dois",
+    "Jornada ao vivo no Didur Fin: a jornada em curso e as encerradas aparecem no Fin novo, com ganhos por app",
+    "kWh de cada conta nas Recargas: o cabeçalho da conta de luz mostra os kWh junto do valor",
+    "Carro (OBD) na versão da Play: adaptador, carro e gravação numa tela própria, em Jornada e viagens",
+    "Sino do Início com as notificações: o que o app avisou fica guardado 30 dias; o que pede ação fica no alto até resolver",
+    "Janela Motivo: a classe e o que a decidiu, com R$/km, R$/hora e a busca cada um na sua régua",
+    "Semana ao volante em litros: no carro a combustão, o que dava para guardar em R$ e litros e a média em km/L"
+   ],
+   "changed": [
+    "Regular em todo lugar: card da oferta, notificação e Voz dizem Regular, como o Histórico e a gaveta",
+    "Bluetooth só ao conectar: a permissão do adaptador é pedida no toque em Conectar, nunca antes"
+   ],
+   "fixed": [
+    "Gaveta: limiares do Motor inteiros: Mínimo, Boa e Ótima não se sobrepõem; a unidade fica embaixo do valor",
+    "Gaveta: linha do lucro sem corte: na gaveta estreita o custo e o km morto aparecem na forma curta",
+    "Nota do passageiro com duas casas: card, painel e gaveta mostram 4,95 como o Histórico, e não 5,0",
+    "Filtros com vírgula na lista: os valores aparecem como R$ 20,00 e 0,95, e não 20.0 e 0.95",
+    "Busca acha tarifas e carregadores: tarifa, horário reduzido, carregadores e bateria levam a Custos do veículo",
+    "Estado do Shizuku no índice: a linha mostra se está conectado, desligado ou sem permissão",
+    "Carregadores com o nome do posto: os da OnCharge mostram o nome em vez do código do aparelho",
+    "Recarga que não houve, pelo OBD: dia sem OBD com a bateria igual no fim não pede mais \"Recarregou — onde?\"",
+    "\"Marcar o lugar\" da recarga abre de novo: no cartão \"Recarregou — onde?\" do Início o toque não abria a folha Casa · Rua · Grátis",
+    "Corrida parada não volta sozinha: sem etapa nova há mais de 1 h, o app pergunta se ela ainda está em andamento"
+   ]
+  },
   {
    "version": "2.0.124",
    "build": 724,
@@ -1142,81 +1315,6 @@
     "Uber com preço dinâmico: a corrida fecha sozinha também com \"Próxima viagem: +R$\" no lugar da busca",
     "Endereço sem cidade: o aviso de lugar procura o endereço perto de você, não em outro estado",
     "Virada do dia: a jornada aberta antes das 4h fecha na virada e outra começa; a meta de hoje conta a manhã"
-   ]
-  },
-  {
-   "version": "2.0.115",
-   "build": 715,
-   "date": "21/11",
-   "items": {
-    "new": [
-     {
-      "emoji": "💰",
-      "area": "Lançamentos",
-      "title": "Importar print da recarga",
-      "body": "o recibo da Tupi ou OnCharge vira a recarga, com taxas e potência."
-     },
-     {
-      "emoji": "💰",
-      "area": "Lançamentos",
-      "title": "Medidor do zero",
-      "body": "na primeira leitura do wallbox, uma chave faz a leitura inteira virar recarga."
-     },
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Potência máxima de recarga",
-      "body": "em Custos do veículo, o teto da avaliação da recarga rápida."
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Meus carregadores",
-      "body": "cada recarga importada vira uma barra: o que o carregador anuncia e o que entrega."
-     },
-     {
-      "emoji": "💰",
-      "area": "Lançamentos",
-      "title": "Ler nota fiscal",
-      "body": "o QR do cupom vira o gasto; no suporte, aponte para a câmera da frente e ouça o bipe."
-     }
-    ],
-    "changed": [
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "O que o painel mostra",
-      "body": "bateria e consumo numa tela só, abrindo na última leitura de qualquer tela."
-     },
-     {
-      "emoji": "💰",
-      "area": "Lançamentos",
-      "title": "Tarifas de casa",
-      "body": "o nome da tarifa aparece inteiro no botão, em até duas linhas."
-     }
-    ],
-    "fixed": [
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Chat da 99",
-      "body": "abrir o chat não marca mais a chegada no embarque (a frase rápida enganava)."
-     }
-    ]
-   },
-   "new": [
-    "Importar print da recarga: o recibo da Tupi ou OnCharge vira a recarga, com taxas e potência.",
-    "Medidor do zero: na primeira leitura do wallbox, uma chave faz a leitura inteira virar recarga.",
-    "Potência máxima de recarga: em Custos do veículo, o teto da avaliação da recarga rápida.",
-    "Meus carregadores: cada recarga importada vira uma barra: o que o carregador anuncia e o que entrega.",
-    "Ler nota fiscal: o QR do cupom vira o gasto; no suporte, aponte para a câmera da frente e ouça o bipe."
-   ],
-   "changed": [
-    "O que o painel mostra: bateria e consumo numa tela só, abrindo na última leitura de qualquer tela.",
-    "Tarifas de casa: o nome da tarifa aparece inteiro no botão, em até duas linhas."
-   ],
-   "fixed": [
-    "Chat da 99: abrir o chat não marca mais a chegada no embarque (a frase rápida enganava)."
    ]
   }
  ]
