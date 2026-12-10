@@ -1,15 +1,85 @@
 {
- "version": "2.0.126",
- "build": 726,
+ "version": "2.0.128",
+ "build": 728,
  "minBuild": 724,
- "publishedAt": "2026-12-10T08:32:31-03:00",
+ "publishedAt": "2026-12-10T18:52:27-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/5vacfih1vnbt0?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/5qcjq9ojkc3do?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:ios:f9e34c550a560ab4546895/releases/45488amm7av2g?utm_source=firebase-tools"
  },
  "history": [
+  {
+   "version": "2.0.128",
+   "build": 728,
+   "date": "10/12",
+   "items": {
+    "new": [],
+    "changed": [
+     {
+      "emoji": "🎯",
+      "area": "Metas",
+      "title": "Semana da meta acumulada",
+      "body": "segue o que falta até o vencimento, não mais a mensal ÷ 4,33; redistribuir sai da tela nela"
+     }
+    ],
+    "fixed": [
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "Total da Uber depois da meia-noite",
+      "body": "com a virada à meia-noite, o total lido até as 04h não conta a noite duas vezes"
+     },
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "Total da 99 depois da meia-noite",
+      "body": "a 99 zera à meia-noite; o total lido até as 04h não apaga mais o da noite"
+     },
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "Corridas do total importado",
+      "body": "o total da Uber conta as viagens que a tela mostra, não mais uma corrida só, também nos dias passados"
+     }
+    ]
+   },
+   "new": [],
+   "changed": [
+    "Semana da meta acumulada: segue o que falta até o vencimento, não mais a mensal ÷ 4,33; redistribuir sai da tela nela"
+   ],
+   "fixed": [
+    "Total da Uber depois da meia-noite: com a virada à meia-noite, o total lido até as 04h não conta a noite duas vezes",
+    "Total da 99 depois da meia-noite: a 99 zera à meia-noite; o total lido até as 04h não apaga mais o da noite",
+    "Corridas do total importado: o total da Uber conta as viagens que a tela mostra, não mais uma corrida só, também nos dias passados"
+   ]
+  },
+  {
+   "version": "2.0.127",
+   "build": 727,
+   "date": "10/12",
+   "items": {
+    "new": [],
+    "changed": [
+     {
+      "emoji": "📲",
+      "area": "App",
+      "title": "Android Auto sem o Pro",
+      "body": "a mensagem no carro diz que o recurso é do Pro, sem pedir para mexer no celular",
+      "platforms": [
+       "android"
+      ]
+     }
+    ],
+    "fixed": []
+   },
+   "new": [],
+   "changed": [
+    "Android Auto sem o Pro: a mensagem no carro diz que o recurso é do Pro, sem pedir para mexer no celular"
+   ],
+   "fixed": []
+  },
   {
    "version": "2.0.126",
    "build": 726,
@@ -931,224 +1001,6 @@
     "Plano de energia sempre: sem parada no meio sai do mesmo jeito, com a bateria do OBD e os carregadores à frente"
    ],
    "fixed": []
-  },
-  {
-   "version": "2.0.118",
-   "build": 718,
-   "date": "25/11",
-   "items": {
-    "new": [
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Seis janelas novas",
-      "body": "Trilho, Régua, Arco, Cápsula, Conversa e Sinal; quem instala começa no Trilho",
-      "highlight": true,
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Ver a rua em toda oferta",
-      "body": "o relevo e a foto da rua sem depender de ladeira; a rota só é pedida no toque",
-      "highlight": true,
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Qual filtro deixou Ruim",
-      "body": "a janela diz o filtro, como «Filtro: com parada», mesmo com número bom",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Grade da janela",
-      "body": "os quatorze estilos lado a lado na mesma oferta; um toque escolhe, Configurar ajusta",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Desligar só a janela",
-      "body": "a oferta segue lida, falada e guardada no Histórico",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Rampa da ladeira",
-      "body": "em Avisos e filtros, a partir de quantos % a oferta avisa",
-      "platforms": [
-       "android"
-      ]
-     }
-    ],
-    "changed": [
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Ladeira que chega tarde",
-      "body": "a janela recomeça a contar quando o aviso chega, e não some com ele",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Foto da rua na oferta",
-      "body": "só abre dentro do Didur Driver; nunca leva para o Google Maps por cima da oferta",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Ver a rua",
-      "body": "Sempre, Só ladeira ou Nunca no lugar da chave; quem tinha desligado fica em Nunca",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Gaveta, balões e barra lateral",
-      "body": "saem da Janela da análise para uma tela própria",
-      "platforms": [
-       "android"
-      ]
-     }
-    ],
-    "fixed": [
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Chaves que não mudavam na tela",
-      "body": "conta de luz, endereço de casa, início da semana, painel simples e imposto agora respondem na hora"
-     }
-    ]
-   },
-   "new": [
-    "Seis janelas novas: Trilho, Régua, Arco, Cápsula, Conversa e Sinal; quem instala começa no Trilho",
-    "Ver a rua em toda oferta: o relevo e a foto da rua sem depender de ladeira; a rota só é pedida no toque",
-    "Qual filtro deixou Ruim: a janela diz o filtro, como «Filtro: com parada», mesmo com número bom",
-    "Grade da janela: os quatorze estilos lado a lado na mesma oferta; um toque escolhe, Configurar ajusta",
-    "Desligar só a janela: a oferta segue lida, falada e guardada no Histórico",
-    "Rampa da ladeira: em Avisos e filtros, a partir de quantos % a oferta avisa"
-   ],
-   "changed": [
-    "Ladeira que chega tarde: a janela recomeça a contar quando o aviso chega, e não some com ele",
-    "Foto da rua na oferta: só abre dentro do Didur Driver; nunca leva para o Google Maps por cima da oferta",
-    "Ver a rua: Sempre, Só ladeira ou Nunca no lugar da chave; quem tinha desligado fica em Nunca",
-    "Gaveta, balões e barra lateral: saem da Janela da análise para uma tela própria"
-   ],
-   "fixed": [
-    "Chaves que não mudavam na tela: conta de luz, endereço de casa, início da semana, painel simples e imposto agora respondem na hora"
-   ]
-  },
-  {
-   "version": "2.0.117",
-   "build": 717,
-   "date": "23/11",
-   "items": {
-    "new": [
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Ladeira antes de aceitar",
-      "body": "a linha debaixo do card diz quanto a rua sobe até o embarque e até o destino",
-      "highlight": true,
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Rua em 3D na oferta",
-      "body": "o Ver abre o relevo com a rota pintada pela rampa; arraste para girar, ▶ percorre",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Foto da rua",
-      "body": "marcadores no embarque, no destino e em cada ladeira abrem a foto do Google daquele ponto",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🧩",
-      "area": "Painel rápido",
-      "title": "Corrida ativa em 3D na gaveta",
-      "body": "a etapa no relevo, com trânsito, pedágio e lugares marcados",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Mapa dos embarques",
-      "body": "o que você e outros marcaram no balão, em hexágonos; toque mostra, troca e abre a corrida",
-      "highlight": true
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Ruas em 3D pelo embarque",
-      "body": "o caminho até um embarque marcado no relevo, com todas as ruas pela rampa"
-     },
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Ver a ladeira em 3D",
-      "body": "em Janela da análise, desliga o botão Ver e deixa só o aviso",
-      "platforms": [
-       "android"
-      ]
-     }
-    ],
-    "changed": [],
-    "fixed": [
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Motivo do nível anterior",
-      "body": "trocar de Evitar para Complicado não deixa mais o motivo velho na marcação"
-     }
-    ]
-   },
-   "new": [
-    "Ladeira antes de aceitar: a linha debaixo do card diz quanto a rua sobe até o embarque e até o destino",
-    "Rua em 3D na oferta: o Ver abre o relevo com a rota pintada pela rampa; arraste para girar, ▶ percorre",
-    "Foto da rua: marcadores no embarque, no destino e em cada ladeira abrem a foto do Google daquele ponto",
-    "Corrida ativa em 3D na gaveta: a etapa no relevo, com trânsito, pedágio e lugares marcados",
-    "Mapa dos embarques: o que você e outros marcaram no balão, em hexágonos; toque mostra, troca e abre a corrida",
-    "Ruas em 3D pelo embarque: o caminho até um embarque marcado no relevo, com todas as ruas pela rampa",
-    "Ver a ladeira em 3D: em Janela da análise, desliga o botão Ver e deixa só o aviso"
-   ],
-   "changed": [],
-   "fixed": [
-    "Motivo do nível anterior: trocar de Evitar para Complicado não deixa mais o motivo velho na marcação"
-   ]
   }
  ]
 }
