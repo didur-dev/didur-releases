@@ -2,12 +2,12 @@
  "version": "0.1.0",
  "build": 10,
  "minBuild": 0,
- "publishedAt": "2026-12-13T16:53:03-03:00",
+ "publishedAt": "2026-12-13T16:55:23-03:00",
  "android": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:android:2f21583286f82fba203cf5/releases/57o87fl3vbbn8?utm_source=firebase-tools"
  },
  "ios": {
-  "url": ""
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:ios:dcb4e81d38576455203cf5/releases/6gtqnc7ef8sbo?utm_source=firebase-tools"
  },
  "macos": {
   "url": ""
