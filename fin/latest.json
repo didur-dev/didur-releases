@@ -1,10 +1,10 @@
 {
  "version": "0.1.0",
- "build": 11,
+ "build": 12,
  "minBuild": 0,
- "publishedAt": "2026-12-14T07:28:30-03:00",
+ "publishedAt": "2026-12-14T09:14:32-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:android:2f21583286f82fba203cf5/releases/4tt5le9ftkoo0?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:android:2f21583286f82fba203cf5/releases/3tisnucu4ergg?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:ios:dcb4e81d38576455203cf5/releases/4o87mpun37qqg?utm_source=firebase-tools"
@@ -13,6 +13,47 @@
   "url": ""
  },
  "history": [
+  {
+   "version": "0.1.0",
+   "build": 12,
+   "date": "14/12",
+   "new": [
+    {
+     "emoji": "💳",
+     "area": "Cartões",
+     "title": "Categoria ao importar a fatura",
+     "body": "cada compra mostra a categoria antes de gravar; toque para trocar, e a loja fica lembrada",
+     "highlight": true
+    }
+   ],
+   "changed": [],
+   "fixed": [
+    {
+     "emoji": "📲",
+     "area": "App",
+     "title": "Prévia dos widgets no iPhone",
+     "body": "ao adicionar, a lista mostra o desenho de cada um, em vez de pedir para abrir o app",
+     "platforms": [
+      "ios"
+     ]
+    },
+    {
+     "emoji": "📲",
+     "area": "App",
+     "title": "Prévia dos widgets no Android",
+     "body": "a lista de widgets mostra o desenho de cada um, em vez do ícone do app",
+     "platforms": [
+      "android"
+     ]
+    },
+    {
+     "emoji": "📲",
+     "area": "App",
+     "title": "Primeiro widget já com os números",
+     "body": "o widget adicionado não pede mais para abrir o app antes"
+    }
+   ]
+  },
   {
    "version": "0.1.0",
    "build": 11,
