@@ -1,15 +1,173 @@
 {
- "version": "2.0.130",
- "build": 730,
+ "version": "2.0.131",
+ "build": 731,
  "minBuild": 724,
- "publishedAt": "2026-12-14T00:53:14-03:00",
+ "publishedAt": "2026-12-26T20:11:11-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/36il2jamarsh8?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/0mm1dtrhb177g?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:ios:f9e34c550a560ab4546895/releases/77ub05c993r20?utm_source=firebase-tools"
  },
  "history": [
+  {
+   "version": "2.0.131",
+   "build": 731,
+   "date": "26/12",
+   "items": {
+    "new": [
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Modo ao vivo do carro",
+      "body": "painel para deixar aberto dirigindo: autonomia, gasto de agora, média por km e custo.",
+      "highlight": true
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Carro na tela de bloqueio",
+      "body": "fora da jornada, abra o app com o carro ligado: consumo, custo e bateria ficam à vista.",
+      "highlight": true,
+      "platforms": [
+       "ios"
+      ]
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "OBD com o app fechado",
+      "body": "o iPhone conecta ao adaptador sozinho quando você liga a chave em Carro e OBD.",
+      "platforms": [
+       "ios"
+      ]
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Preço da energia num toque",
+      "body": "toque no custo e troque o preço, só neste trajeto ou daqui para frente."
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Carregadores favoritos",
+      "body": "marque com a estrela; mostram com quanto de bateria você chega."
+     }
+    ],
+    "changed": [
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "Uber parada pesa menos",
+      "body": "sem oferta na tela, o app deixa de vasculhar a tela da Uber a cada leitura.",
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "Print da oferta sem peso extra",
+      "body": "só o quadro que vira oferta é gravado; antes, todo quadro lido ia ao disco.",
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Gasto do carro quase na hora",
+      "body": "potência e velocidade atualizam a cada leitura, em vez de esperar a volta inteira."
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Para onde foi a energia",
+      "body": "a tela do carro separa andando, velocidade, parado e freada, com custo por km e semana."
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Nota de condução mais justa",
+      "body": "só depois de 2 km, sem descontar espera com o ar nem retomada na estrada."
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Carregadores da rota",
+      "body": "aparecem os do plano, seus favoritos e os melhores do caminho; o resto em Ver todos."
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Pedágio pergunta o preço",
+      "body": "ao passar na praça, você confirma ou corrige o valor."
+     }
+    ],
+    "fixed": [
+     {
+      "emoji": "🚗",
+      "area": "Corrida",
+      "title": "Leitura desligada para de vez",
+      "body": "com a leitura desligada, nenhum print da tela é tirado, nem com a 99 aberta.",
+      "platforms": [
+       "android"
+      ]
+     },
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "GPS parado não reinicia à toa",
+      "body": "carro parado não faz mais o app religar o GPS a cada poucos minutos."
+     },
+     {
+      "emoji": "📲",
+      "area": "App",
+      "title": "Abrir pelo widget sem fechar",
+      "body": "no iPhone, tocar no widget ou no aviso com o app fechado podia derrubá-lo.",
+      "platforms": [
+       "ios"
+      ]
+     },
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "Preço do litro ao volante",
+      "body": "a semana usa o litro da hora de cada trecho, e recarga em kWh não conta como litro."
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Recarga contada duas vezes",
+      "body": "a lançada à mão e a lida pelo OBD viram uma só, com Desfazer."
+     }
+    ]
+   },
+   "new": [
+    "Modo ao vivo do carro: painel para deixar aberto dirigindo: autonomia, gasto de agora, média por km e custo.",
+    "Carro na tela de bloqueio: fora da jornada, abra o app com o carro ligado: consumo, custo e bateria ficam à vista.",
+    "OBD com o app fechado: o iPhone conecta ao adaptador sozinho quando você liga a chave em Carro e OBD.",
+    "Preço da energia num toque: toque no custo e troque o preço, só neste trajeto ou daqui para frente.",
+    "Carregadores favoritos: marque com a estrela; mostram com quanto de bateria você chega."
+   ],
+   "changed": [
+    "Uber parada pesa menos: sem oferta na tela, o app deixa de vasculhar a tela da Uber a cada leitura.",
+    "Print da oferta sem peso extra: só o quadro que vira oferta é gravado; antes, todo quadro lido ia ao disco.",
+    "Gasto do carro quase na hora: potência e velocidade atualizam a cada leitura, em vez de esperar a volta inteira.",
+    "Para onde foi a energia: a tela do carro separa andando, velocidade, parado e freada, com custo por km e semana.",
+    "Nota de condução mais justa: só depois de 2 km, sem descontar espera com o ar nem retomada na estrada.",
+    "Carregadores da rota: aparecem os do plano, seus favoritos e os melhores do caminho; o resto em Ver todos.",
+    "Pedágio pergunta o preço: ao passar na praça, você confirma ou corrige o valor."
+   ],
+   "fixed": [
+    "Leitura desligada para de vez: com a leitura desligada, nenhum print da tela é tirado, nem com a 99 aberta.",
+    "GPS parado não reinicia à toa: carro parado não faz mais o app religar o GPS a cada poucos minutos.",
+    "Abrir pelo widget sem fechar: no iPhone, tocar no widget ou no aviso com o app fechado podia derrubá-lo.",
+    "Preço do litro ao volante: a semana usa o litro da hora de cada trecho, e recarga em kWh não conta como litro.",
+    "Recarga contada duas vezes: a lançada à mão e a lida pelo OBD viram uma só, com Desfazer."
+   ]
+  },
   {
    "version": "2.0.130",
    "build": 730,
@@ -535,139 +693,6 @@
     "OBD no Pro: a leitura do carro pelo adaptador OBD passa a ser do Pro e do Ultra"
    ],
    "fixed": []
-  },
-  {
-   "version": "2.0.121",
-   "build": 721,
-   "date": "04/12",
-   "items": {
-    "new": [
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "O carro ao vivo",
-      "body": "com o OBD, bateria ou tanque, consumo, nota e dicas, mesmo sem jornada nem viagem",
-      "highlight": true,
-      "direct": true,
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Fim do trajeto",
-      "body": "ao desligar o carro, um balão com o gasto, o consumo e o que pesou; desliga em Avisos do OBD",
-      "direct": true,
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Indique e ganhe",
-      "body": "mande o seu link; cada amigo que usar o app em 3 dias vale 7 dias de Pro, ou adia a cobrança de quem já assina",
-      "highlight": true
-     }
-    ],
-    "changed": [
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Energia da viagem com um número só",
-      "body": "painel, balão, avisos e carregadores mostram a mesma chegada, pela velocidade da rota e a subida",
-      "direct": true,
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Chip do aviso de energia fica",
-      "body": "o OK fecha o aviso, mas o chip continua enquanto não chegar sem recarregar",
-      "direct": true,
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Números do carro a cada 2 s",
-      "body": "com o mapa na tela, o OBD atualiza o gasto de agora a cada 2 s; a velocidade sugerida vira contorno",
-      "direct": true,
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "OBD conecta ao abrir o app",
-      "body": "ou no Android Auto, e solta 2 min após desligar; até lá outro app de OBD não conecta",
-      "direct": true,
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Teste e limite do Grátis sem versão nova",
-      "body": "os dias do teste, a hora do Grátis e os textos dos planos mudam pelo servidor"
-     }
-    ],
-    "fixed": [
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Consumo por velocidade na estrada",
-      "body": "a curva enche dirigindo normal na rodovia, com subida e trânsito, e mostra a cidade",
-      "direct": true,
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Rota cortando a curva",
-      "body": "a linha azul da rota segue a curva da estrada em vez de ir reta do carro ao ponto seguinte",
-      "direct": true,
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "⏱️",
-      "area": "Jornada",
-      "title": "Total da Uber no visual novo",
-      "body": "o ganho de hoje volta a ser lido do painel novo da Uber, e o antigo segue valendo",
-      "platforms": [
-       "android"
-      ]
-     }
-    ]
-   },
-   "new": [
-    "O carro ao vivo: com o OBD, bateria ou tanque, consumo, nota e dicas, mesmo sem jornada nem viagem",
-    "Fim do trajeto: ao desligar o carro, um balão com o gasto, o consumo e o que pesou; desliga em Avisos do OBD",
-    "Indique e ganhe: mande o seu link; cada amigo que usar o app em 3 dias vale 7 dias de Pro, ou adia a cobrança de quem já assina"
-   ],
-   "changed": [
-    "Energia da viagem com um número só: painel, balão, avisos e carregadores mostram a mesma chegada, pela velocidade da rota e a subida",
-    "Chip do aviso de energia fica: o OK fecha o aviso, mas o chip continua enquanto não chegar sem recarregar",
-    "Números do carro a cada 2 s: com o mapa na tela, o OBD atualiza o gasto de agora a cada 2 s; a velocidade sugerida vira contorno",
-    "OBD conecta ao abrir o app: ou no Android Auto, e solta 2 min após desligar; até lá outro app de OBD não conecta",
-    "Teste e limite do Grátis sem versão nova: os dias do teste, a hora do Grátis e os textos dos planos mudam pelo servidor"
-   ],
-   "fixed": [
-    "Consumo por velocidade na estrada: a curva enche dirigindo normal na rodovia, com subida e trânsito, e mostra a cidade",
-    "Rota cortando a curva: a linha azul da rota segue a curva da estrada em vez de ir reta do carro ao ponto seguinte",
-    "Total da Uber no visual novo: o ganho de hoje volta a ser lido do painel novo da Uber, e o antigo segue valendo"
-   ]
   }
  ]
 }
