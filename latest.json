@@ -1,15 +1,49 @@
 {
- "version": "2.0.131",
- "build": 731,
+ "version": "2.0.132",
+ "build": 732,
  "minBuild": 724,
- "publishedAt": "2026-12-26T20:12:19-03:00",
+ "publishedAt": "2026-12-26T21:39:01-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/0mm1dtrhb177g?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/7q7bb7h13ml00?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:ios:f9e34c550a560ab4546895/releases/3q1uhth110ot0?utm_source=firebase-tools"
  },
  "history": [
+  {
+   "version": "2.0.132",
+   "build": 732,
+   "date": "27/12",
+   "items": {
+    "new": [],
+    "changed": [
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Carro ao vivo durante a viagem",
+      "body": "com o OBD lendo, abra o painel pelo Início, pela viagem ou pelo botão do mapa.",
+      "platforms": [
+       "android"
+      ]
+     }
+    ],
+    "fixed": [
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Não embarcou na viagem iniciada",
+      "body": "tire quem cancelou tocando no nome dele, mesmo depois de sair. Dá para desfazer."
+     }
+    ]
+   },
+   "new": [],
+   "changed": [
+    "Carro ao vivo durante a viagem: com o OBD lendo, abra o painel pelo Início, pela viagem ou pelo botão do mapa."
+   ],
+   "fixed": [
+    "Não embarcou na viagem iniciada: tire quem cancelou tocando no nome dele, mesmo depois de sair. Dá para desfazer."
+   ]
+  },
   {
    "version": "2.0.131",
    "build": 731,
@@ -624,73 +658,6 @@
    ],
    "changed": [
     "Aviso do Ultra: recusa, automações e Shizuku mostram o que vem no Ultra e o teste de 7 dias sem cartão"
-   ],
-   "fixed": []
-  },
-  {
-   "version": "2.0.122",
-   "build": 722,
-   "date": "04/12",
-   "items": {
-    "new": [
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Plano Básico",
-      "body": "leitura sem limite por R$ 6,99/mês, num celular por vez, 7 dias grátis"
-     },
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Convite com imagem",
-      "body": "o Compartilhar manda o convite com seu código e o QR do link"
-     }
-    ],
-    "changed": [
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Modo básico agora é Modo leve",
-      "body": "o modo para celular fraco mudou de nome, para não confundir com o plano Básico"
-     },
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Indique e ganhe por etapa",
-      "body": "amigo entrou +1 dia, assinou o Básico +3, o Pro +6"
-     },
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Recusa automática no Ultra",
-      "body": "na versão direta, recusa, automações e Shizuku passam a ser do Ultra; o teste de 7 dias é Ultra",
-      "direct": true,
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "OBD no Pro",
-      "body": "a leitura do carro pelo adaptador OBD passa a ser do Pro e do Ultra",
-      "direct": true,
-      "platforms": [
-       "android"
-      ]
-     }
-    ],
-    "fixed": []
-   },
-   "new": [
-    "Plano Básico: leitura sem limite por R$ 6,99/mês, num celular por vez, 7 dias grátis",
-    "Convite com imagem: o Compartilhar manda o convite com seu código e o QR do link"
-   ],
-   "changed": [
-    "Modo básico agora é Modo leve: o modo para celular fraco mudou de nome, para não confundir com o plano Básico",
-    "Indique e ganhe por etapa: amigo entrou +1 dia, assinou o Básico +3, o Pro +6",
-    "Recusa automática no Ultra: na versão direta, recusa, automações e Shizuku passam a ser do Ultra; o teste de 7 dias é Ultra",
-    "OBD no Pro: a leitura do carro pelo adaptador OBD passa a ser do Pro e do Ultra"
    ],
    "fixed": []
   }
