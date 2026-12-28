@@ -1,10 +1,10 @@
 {
  "version": "0.1.0",
- "build": 12,
+ "build": 15,
  "minBuild": 0,
- "publishedAt": "2026-12-14T09:18:21-03:00",
+ "publishedAt": "2026-12-28T13:16:40-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:android:2f21583286f82fba203cf5/releases/3tisnucu4ergg?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:android:2f21583286f82fba203cf5/releases/660iganmihvoo?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:ios:dcb4e81d38576455203cf5/releases/26apg9tduiug0?utm_source=firebase-tools"
@@ -13,6 +13,129 @@
   "url": ""
  },
  "history": [
+  {
+   "version": "0.1.0",
+   "build": 15,
+   "date": "28/12",
+   "new": [
+    {
+     "emoji": "🏠",
+     "area": "Início",
+     "title": "Planejamento do próximo mês",
+     "body": "passe o mês no Início e veja a sobra prevista, o que muda e as contas por dia",
+     "highlight": true
+    },
+    {
+     "emoji": "💳",
+     "area": "Cartões",
+     "title": "Importar no planejamento",
+     "body": "atualize a fatura prevista com o arquivo do banco, direto do Início",
+     "highlight": true
+    }
+   ],
+   "changed": [
+    {
+     "emoji": "🔔",
+     "area": "Avisos",
+     "title": "Lembrete sem confirmar o mês",
+     "body": "o aluguel do dia 1º é lembrado no dia 31; o botão Confirmar saiu do app"
+    }
+   ],
+   "fixed": [
+    {
+     "emoji": "🧾",
+     "area": "Contas",
+     "title": "Conta em R$ 0,00",
+     "body": "cartão sem compra não fica mais em A pagar nem vencido; aparece como zerada em Pagas",
+     "highlight": true
+    },
+    {
+     "emoji": "🧾",
+     "area": "Contas",
+     "title": "Assinatura no cartão",
+     "body": "não aparece mais como vencida em Todas; quem vence é a fatura do cartão"
+    }
+   ]
+  },
+  {
+   "version": "0.1.0",
+   "build": 14,
+   "date": "24/12",
+   "new": [
+    {
+     "emoji": "📲",
+     "area": "App",
+     "title": "Didur Fin no Apple Watch",
+     "body": "sobra, contas da semana, Uber, gastos e bancos no pulso, com os números do iPhone",
+     "highlight": true,
+     "platforms": [
+      "ios"
+     ]
+    },
+    {
+     "emoji": "🧾",
+     "area": "Contas",
+     "title": "Paguei no relógio",
+     "body": "marque a conta paga pelo pulso, com o valor dela ou outro, e desfaça se errou",
+     "highlight": true,
+     "platforms": [
+      "ios"
+     ]
+    },
+    {
+     "emoji": "🛒",
+     "area": "Gastos",
+     "title": "Lançar no relógio",
+     "body": "valor, como pagou e categoria em três toques; entra no Fin quando o app abrir no iPhone",
+     "platforms": [
+      "ios"
+     ]
+    },
+    {
+     "emoji": "📲",
+     "area": "App",
+     "title": "Fin no mostrador",
+     "body": "sobra, próxima conta, Uber e o atalho de gasto no mostrador e na Smart Stack do relógio",
+     "platforms": [
+      "ios"
+     ]
+    },
+    {
+     "emoji": "🔔",
+     "area": "Avisos",
+     "title": "Paguei no lembrete",
+     "body": "marque a conta paga direto no aviso da véspera, no iPhone ou no relógio",
+     "platforms": [
+      "ios"
+     ]
+    }
+   ],
+   "changed": [],
+   "fixed": []
+  },
+  {
+   "version": "0.1.0",
+   "build": 13,
+   "date": "24/12",
+   "new": [],
+   "changed": [
+    {
+     "emoji": "📲",
+     "area": "App",
+     "title": "Ícone novo",
+     "body": "uma carteira no lugar da letra D, no ícone, na abertura e na tela de entrar",
+     "highlight": true
+    }
+   ],
+   "fixed": [
+    {
+     "emoji": "📲",
+     "area": "App",
+     "title": "Janela no Mac",
+     "body": "o app reabre no tamanho e no lugar em que você deixou a janela"
+    }
+   ]
+  },
   {
    "version": "0.1.0",
    "build": 12,
