@@ -1,10 +1,10 @@
 {
  "version": "0.1.0",
- "build": 18,
+ "build": 19,
  "minBuild": 0,
- "publishedAt": "2026-12-28T17:19:22-03:00",
+ "publishedAt": "2026-12-28T18:23:47-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:android:2f21583286f82fba203cf5/releases/2mnans5oaog4o?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:android:2f21583286f82fba203cf5/releases/2077thaedt990?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:ios:dcb4e81d38576455203cf5/releases/14ibqrrd9opuo?utm_source=firebase-tools"
@@ -13,6 +13,22 @@
   "url": ""
  },
  "history": [
+  {
+   "version": "0.1.0",
+   "build": 19,
+   "date": "28/12",
+   "new": [],
+   "changed": [],
+   "fixed": [
+    {
+     "emoji": "🛒",
+     "area": "Gastos",
+     "title": "Nota fiscal de Santa Catarina",
+     "body": "a validação da Sefaz abre dentro do app e dá tempo de resolver; antes a nota falhava",
+     "highlight": true
+    }
+   ]
+  },
   {
    "version": "0.1.0",
    "build": 18,
@@ -310,35 +326,6 @@
    ],
    "changed": [],
    "fixed": []
-  },
-  {
-   "version": "0.1.0",
-   "build": 9,
-   "date": "12/12",
-   "new": [],
-   "changed": [
-    {
-     "emoji": "🏠",
-     "area": "Início",
-     "title": "Sobra do mês seguinte",
-     "body": "o lado \"No cartão\" virou \"Sobra de janeiro\", e tocar nele leva o Início para o mês seguinte",
-     "highlight": true
-    },
-    {
-     "emoji": "🏠",
-     "area": "Início",
-     "title": "Sobra prevista",
-     "body": "o mês seguinte mostra a sobra antes de o salário entrar, marcada \"prevista\""
-    }
-   ],
-   "fixed": [
-    {
-     "emoji": "📲",
-     "area": "App",
-     "title": "Registro estragado",
-     "body": "um registro com defeito não derruba mais a tela inteira de cartões, gastos ou entradas"
-    }
-   ]
   }
  ]
 }
