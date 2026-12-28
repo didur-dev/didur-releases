@@ -1,15 +1,163 @@
 {
- "version": "2.0.132",
- "build": 732,
+ "version": "2.0.133",
+ "build": 733,
  "minBuild": 724,
- "publishedAt": "2026-12-26T21:39:01-03:00",
+ "publishedAt": "2026-12-28T09:53:46-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/7q7bb7h13ml00?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/151k1gk6sbblo?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:ios:f9e34c550a560ab4546895/releases/3q1uhth110ot0?utm_source=firebase-tools"
  },
  "history": [
+  {
+   "version": "2.0.133",
+   "build": 733,
+   "date": "28/12",
+   "items": {
+    "new": [
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Ao vivo com Carro, Viagem e Mapa",
+      "body": "em viagem, três telas cheias; toque na aba ou arraste para trocar",
+      "highlight": true
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Aba Passageiros no ao vivo",
+      "body": "quem desce e sobe, quem falta pagar e as mensagens; abre sozinha na parada",
+      "highlight": true
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Se eu for a 70, 80, 90, 100 ou 110",
+      "body": "com quanto de bateria e a que horas você chega em cada velocidade"
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Avisos de consumo na viagem",
+      "body": "ir a 90, o que a serra devolveu e com quanto sair para a volta"
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Para onde foi a bateria",
+      "body": "ao chegar no destino, quanto cada trecho da viagem gastou ou devolveu"
+     },
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "A descida pagou a subida?",
+      "body": "na viagem, o gráfico pinta as duas e diz quanto a descida pagou"
+     },
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "Quanto custou andar a 100",
+      "body": "acima de 90, quanto gastaria a 80 e a 90 e os minutos a mais"
+     },
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "O carro: regeneração em números",
+      "body": "kWh que voltaram, pico, tempo e os km ganhos de volta"
+     },
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "Linha dos últimos 2 minutos",
+      "body": "o kW que gastou e o que voltou, com o maior valor de cada lado"
+     },
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "Alerta de ritmo",
+      "body": "avisa quando você gasta além do normal naquela velocidade, já sem contar subida e descida"
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Trânsito na barra da viagem",
+      "body": "lento em laranja, parado em vermelho, o atraso e a que distância"
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Relevo à frente",
+      "body": "a subida e a descida até o destino, com os kWh de cada uma"
+     }
+    ],
+    "changed": [
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "Ao vivo com o kW na frente",
+      "body": "gasto e regeneração com valor, bateria em kWh e os últimos 10 km",
+      "highlight": true
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Mapa da viagem em tela cheia",
+      "body": "passageiros, Lançar e trânsito ficam no botão de três pontos"
+     },
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "Preço da energia em O carro",
+      "body": "o custo saiu do ao vivo; troque o preço no lápis, no fim da tela"
+     }
+    ],
+    "fixed": [
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Chego com, pelo seu ritmo",
+      "body": "a conta usava a velocidade da rota e prometia bateria a mais"
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Subida e descida da viagem",
+      "body": "a conta de chegada usava trechos fora de ordem; agora só o que falta"
+     },
+     {
+      "emoji": "🗺️",
+      "area": "Mapa",
+      "title": "Média e kW iguais em toda tela",
+      "body": "a média conta o gasto parado, como no painel do carro, e o kW é o do instante."
+     }
+    ]
+   },
+   "new": [
+    "Ao vivo com Carro, Viagem e Mapa: em viagem, três telas cheias; toque na aba ou arraste para trocar",
+    "Aba Passageiros no ao vivo: quem desce e sobe, quem falta pagar e as mensagens; abre sozinha na parada",
+    "Se eu for a 70, 80, 90, 100 ou 110: com quanto de bateria e a que horas você chega em cada velocidade",
+    "Avisos de consumo na viagem: ir a 90, o que a serra devolveu e com quanto sair para a volta",
+    "Para onde foi a bateria: ao chegar no destino, quanto cada trecho da viagem gastou ou devolveu",
+    "A descida pagou a subida?: na viagem, o gráfico pinta as duas e diz quanto a descida pagou",
+    "Quanto custou andar a 100: acima de 90, quanto gastaria a 80 e a 90 e os minutos a mais",
+    "O carro: regeneração em números: kWh que voltaram, pico, tempo e os km ganhos de volta",
+    "Linha dos últimos 2 minutos: o kW que gastou e o que voltou, com o maior valor de cada lado",
+    "Alerta de ritmo: avisa quando você gasta além do normal naquela velocidade, já sem contar subida e descida",
+    "Trânsito na barra da viagem: lento em laranja, parado em vermelho, o atraso e a que distância",
+    "Relevo à frente: a subida e a descida até o destino, com os kWh de cada uma"
+   ],
+   "changed": [
+    "Ao vivo com o kW na frente: gasto e regeneração com valor, bateria em kWh e os últimos 10 km",
+    "Mapa da viagem em tela cheia: passageiros, Lançar e trânsito ficam no botão de três pontos",
+    "Preço da energia em O carro: o custo saiu do ao vivo; troque o preço no lápis, no fim da tela"
+   ],
+   "fixed": [
+    "Chego com, pelo seu ritmo: a conta usava a velocidade da rota e prometia bateria a mais",
+    "Subida e descida da viagem: a conta de chegada usava trechos fora de ordem; agora só o que falta",
+    "Média e kW iguais em toda tela: a média conta o gasto parado, como no painel do carro, e o kW é o do instante."
+   ]
+  },
   {
    "version": "2.0.132",
    "build": 732,
@@ -602,64 +750,6 @@
    "fixed": [
     "Conta, sync e planos de volta: o endereço do servidor mudou; atualize para entrar, sincronizar e assinar de novo"
    ]
-  },
-  {
-   "version": "2.0.123",
-   "build": 723,
-   "date": "05/12",
-   "items": {
-    "new": [
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Comunidade no WhatsApp e no Telegram",
-      "body": "o Ajuda e suporte e as Novidades levam aos grupos de dúvidas e de avisos"
-     },
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Assinar sem a Play",
-      "body": "na versão direta, Básico, Pro e Ultra no cartão; o app avisa quando o pagamento entra",
-      "highlight": true,
-      "direct": true,
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Já assinei",
-      "body": "a assinatura feita pelo site entra na sua conta pelo código do pedido",
-      "direct": true,
-      "platforms": [
-       "android"
-      ]
-     }
-    ],
-    "changed": [
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Aviso do Ultra",
-      "body": "recusa, automações e Shizuku mostram o que vem no Ultra e o teste de 7 dias sem cartão",
-      "direct": true,
-      "platforms": [
-       "android"
-      ]
-     }
-    ],
-    "fixed": []
-   },
-   "new": [
-    "Comunidade no WhatsApp e no Telegram: o Ajuda e suporte e as Novidades levam aos grupos de dúvidas e de avisos",
-    "Assinar sem a Play: na versão direta, Básico, Pro e Ultra no cartão; o app avisa quando o pagamento entra",
-    "Já assinei: a assinatura feita pelo site entra na sua conta pelo código do pedido"
-   ],
-   "changed": [
-    "Aviso do Ultra: recusa, automações e Shizuku mostram o que vem no Ultra e o teste de 7 dias sem cartão"
-   ],
-   "fixed": []
   }
  ]
 }
