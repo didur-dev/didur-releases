@@ -2,9 +2,9 @@
  "version": "2.0.134",
  "build": 734,
  "minBuild": 724,
- "publishedAt": "2026-12-28T15:23:24-03:00",
+ "publishedAt": "2026-12-28T15:23:38-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/151k1gk6sbblo?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/387tis87m56so?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:ios:f9e34c550a560ab4546895/releases/3qe020ak07kng?utm_source=firebase-tools"
