@@ -1,15 +1,67 @@
 {
- "version": "2.0.133",
- "build": 733,
+ "version": "2.0.134",
+ "build": 734,
  "minBuild": 724,
- "publishedAt": "2026-12-28T09:53:46-03:00",
+ "publishedAt": "2026-12-28T15:23:24-03:00",
  "android": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/151k1gk6sbblo?utm_source=firebase-tools"
  },
  "ios": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:ios:f9e34c550a560ab4546895/releases/3q1uhth110ot0?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:ios:f9e34c550a560ab4546895/releases/3qe020ak07kng?utm_source=firebase-tools"
  },
  "history": [
+  {
+   "version": "2.0.134",
+   "build": 734,
+   "date": "28/12",
+   "items": {
+    "new": [
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "Dois aparelhos no carro",
+      "body": "quem tem a jornada ou a viagem lê o adaptador; a troca é sozinha e com aviso",
+      "highlight": true
+     },
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "O outro aparelho ao vivo",
+      "body": "carro, jornada e viagem do outro celular da conta, na hora e só para ver",
+      "highlight": true
+     },
+     {
+      "emoji": "⚙️",
+      "area": "Configurações",
+      "title": "Quem lê o carro",
+      "body": "escolha em Carro (OBD) o aparelho que lê fora da jornada e da viagem"
+     },
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "Histórico do carro nos dois",
+      "body": "trajetos, energia e recargas vão para o outro aparelho, sem a posição"
+     },
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "Gastei no ao vivo",
+      "body": "os kWh gastos aparecem nas abas Carro e Viagem"
+     }
+    ],
+    "changed": [],
+    "fixed": []
+   },
+   "new": [
+    "Dois aparelhos no carro: quem tem a jornada ou a viagem lê o adaptador; a troca é sozinha e com aviso",
+    "O outro aparelho ao vivo: carro, jornada e viagem do outro celular da conta, na hora e só para ver",
+    "Quem lê o carro: escolha em Carro (OBD) o aparelho que lê fora da jornada e da viagem",
+    "Histórico do carro nos dois: trajetos, energia e recargas vão para o outro aparelho, sem a posição",
+    "Gastei no ao vivo: os kWh gastos aparecem nas abas Carro e Viagem"
+   ],
+   "changed": [],
+   "fixed": []
+  },
   {
    "version": "2.0.133",
    "build": 733,
@@ -709,46 +761,6 @@
     "Recarga que não houve, pelo OBD: dia sem OBD com a bateria igual no fim não pede mais \"Recarregou — onde?\"",
     "\"Marcar o lugar\" da recarga abre de novo: no cartão \"Recarregou — onde?\" do Início o toque não abria a folha Casa · Rua · Grátis",
     "Corrida parada não volta sozinha: sem etapa nova há mais de 1 h, o app pergunta se ela ainda está em andamento"
-   ]
-  },
-  {
-   "version": "2.0.124",
-   "build": 724,
-   "date": "07/12",
-   "items": {
-    "new": [
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Relatar e sugerir pelo app",
-      "body": "problema com print e log ou ideia; a resposta volta em Meus relatos, com aviso",
-      "highlight": true
-     },
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Sugestões da comunidade",
-      "body": "vote nas ideias que a equipe publicou; quem votou é avisado quando sair"
-     }
-    ],
-    "changed": [],
-    "fixed": [
-     {
-      "emoji": "📲",
-      "area": "App",
-      "title": "Conta, sync e planos de volta",
-      "body": "o endereço do servidor mudou; atualize para entrar, sincronizar e assinar de novo",
-      "highlight": true
-     }
-    ]
-   },
-   "new": [
-    "Relatar e sugerir pelo app: problema com print e log ou ideia; a resposta volta em Meus relatos, com aviso",
-    "Sugestões da comunidade: vote nas ideias que a equipe publicou; quem votou é avisado quando sair"
-   ],
-   "changed": [],
-   "fixed": [
-    "Conta, sync e planos de volta: o endereço do servidor mudou; atualize para entrar, sincronizar e assinar de novo"
    ]
   }
  ]
