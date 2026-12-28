@@ -1,10 +1,10 @@
 {
  "version": "0.1.0",
- "build": 19,
+ "build": 20,
  "minBuild": 0,
- "publishedAt": "2026-12-28T18:23:59-03:00",
+ "publishedAt": "2026-12-28T19:18:30-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:android:2f21583286f82fba203cf5/releases/2077thaedt990?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:android:2f21583286f82fba203cf5/releases/74etrs2814ahg?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:ios:dcb4e81d38576455203cf5/releases/4k9ar97sf6rjg?utm_source=firebase-tools"
@@ -13,6 +13,28 @@
   "url": ""
  },
  "history": [
+  {
+   "version": "0.1.0",
+   "build": 20,
+   "date": "28/12",
+   "new": [],
+   "changed": [
+    {
+     "emoji": "🚗",
+     "area": "Uber",
+     "title": "Mínimo do mês no Driver",
+     "body": "o Fin manda a sobra do salário, e o Driver avisa quando você atinge o mínimo"
+    }
+   ],
+   "fixed": [
+    {
+     "emoji": "📲",
+     "area": "App",
+     "title": "Entrar com Google",
+     "body": "entrar num app Didur não tira mais a sua conta do outro"
+    }
+   ]
+  },
   {
    "version": "0.1.0",
    "build": 19,
@@ -298,34 +320,6 @@
      ]
     }
    ]
-  },
-  {
-   "version": "0.1.0",
-   "build": 10,
-   "date": "13/12",
-   "new": [
-    {
-     "emoji": "📲",
-     "area": "App",
-     "title": "Aviso de versão nova",
-     "body": "ao abrir, o app mostra a versão nova e o que mudou, com \"Atualizar\" e \"Agora não\"",
-     "highlight": true
-    },
-    {
-     "emoji": "📲",
-     "area": "App",
-     "title": "O que há de novo",
-     "body": "depois de atualizar, o app mostra uma vez o que mudou desde a versão que você tinha"
-    },
-    {
-     "emoji": "⚙️",
-     "area": "Ajustes",
-     "title": "Sobre o app",
-     "body": "a versão instalada, procurar atualização, as novidades e a política de privacidade"
-    }
-   ],
-   "changed": [],
-   "fixed": []
   }
  ]
 }
