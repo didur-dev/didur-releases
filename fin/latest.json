@@ -1,10 +1,10 @@
 {
  "version": "0.1.0",
- "build": 16,
+ "build": 17,
  "minBuild": 0,
- "publishedAt": "2026-12-28T14:26:35-03:00",
+ "publishedAt": "2026-12-28T16:19:40-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:android:2f21583286f82fba203cf5/releases/3pov5e6ua6b80?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:android:2f21583286f82fba203cf5/releases/7u9v66k7164n8?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:ios:dcb4e81d38576455203cf5/releases/054g2v2sidsp0?utm_source=firebase-tools"
@@ -13,6 +13,22 @@
   "url": ""
  },
  "history": [
+  {
+   "version": "0.1.0",
+   "build": 17,
+   "date": "28/12",
+   "new": [
+    {
+     "emoji": "📲",
+     "area": "App",
+     "title": "Aviso de sessão vencida",
+     "body": "se este aparelho parar de sincronizar, um aviso no topo diz e leva a entrar de novo",
+     "highlight": true
+    }
+   ],
+   "changed": [],
+   "fixed": []
+  },
   {
    "version": "0.1.0",
    "build": 16,
@@ -327,41 +343,6 @@
      "area": "App",
      "title": "Primeiro uso",
      "body": "correções nos passos de quem abre o app pela primeira vez"
-    }
-   ]
-  },
-  {
-   "version": "0.1.0",
-   "build": 7,
-   "date": "12/12",
-   "new": [
-    {
-     "emoji": "🛒",
-     "area": "Gastos",
-     "title": "Gastos do mês",
-     "body": "cartão, pix, dinheiro e vale numa lista só, por categoria ou por data, com busca",
-     "highlight": true
-    },
-    {
-     "emoji": "🏠",
-     "area": "Início",
-     "title": "Card dos gastos",
-     "body": "os três últimos gastos do mês e o total, com \"Ver todos\""
-    },
-    {
-     "emoji": "🏦",
-     "area": "Bancos",
-     "title": "Vale, transferir e entrou dinheiro",
-     "body": "o vale com recarga e o dinheiro entre os bancos"
-    }
-   ],
-   "changed": [],
-   "fixed": [
-    {
-     "emoji": "🛒",
-     "area": "Gastos",
-     "title": "QR da nota fiscal",
-     "body": "a nota que a Sefaz dizia \"mal formatada\" agora lança o gasto"
     }
    ]
   }
