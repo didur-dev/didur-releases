@@ -1,15 +1,61 @@
 {
- "version": "2.0.134",
- "build": 734,
+ "version": "2.0.135",
+ "build": 735,
  "minBuild": 724,
- "publishedAt": "2026-12-28T15:23:38-03:00",
+ "publishedAt": "2026-12-28T19:24:53-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/387tis87m56so?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:android:2a8c57212fcddda7546895/releases/38tnuhpbhoi0o?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:294058965520:ios:f9e34c550a560ab4546895/releases/3qe020ak07kng?utm_source=firebase-tools"
  },
  "history": [
+  {
+   "version": "2.0.135",
+   "build": 735,
+   "date": "28/12",
+   "items": {
+    "new": [
+     {
+      "emoji": "🎯",
+      "area": "Metas",
+      "title": "Mínimo do mês",
+      "body": "quanto rodar para as contas fecharem usando a sobra do salário, com o Didur Fin",
+      "highlight": true
+     },
+     {
+      "emoji": "🎯",
+      "area": "Metas",
+      "title": "Aviso do mínimo do mês",
+      "body": "avisa quando você atinge e quando um gasto no Didur Fin faz ele subir"
+     },
+     {
+      "emoji": "📲",
+      "area": "App",
+      "title": "Relatar pelo Início",
+      "body": "um cartão no fim do Início manda um problema ou uma ideia em dois toques"
+     }
+    ],
+    "changed": [],
+    "fixed": [
+     {
+      "emoji": "⏱️",
+      "area": "Jornada",
+      "title": "Viagem do outro aparelho",
+      "body": "mostra de quantas pessoas falta receber e os kWh que voltaram"
+     }
+    ]
+   },
+   "new": [
+    "Mínimo do mês: quanto rodar para as contas fecharem usando a sobra do salário, com o Didur Fin",
+    "Aviso do mínimo do mês: avisa quando você atinge e quando um gasto no Didur Fin faz ele subir",
+    "Relatar pelo Início: um cartão no fim do Início manda um problema ou uma ideia em dois toques"
+   ],
+   "changed": [],
+   "fixed": [
+    "Viagem do outro aparelho: mostra de quantas pessoas falta receber e os kWh que voltaram"
+   ]
+  },
   {
    "version": "2.0.134",
    "build": 734,
@@ -588,179 +634,6 @@
    "fixed": [
     "99: card novo com contagem: o botão \"Tentando encontrar\" não entra mais no endereço de destino",
     "99: distância sem vírgula: \"13 4 km\" lido na lista Solicitações volta a ser 13,4 km, não 4 km"
-   ]
-  },
-  {
-   "version": "2.0.125",
-   "build": 725,
-   "date": "09/12",
-   "items": {
-    "new": [
-     {
-      "emoji": "🎯",
-      "area": "Metas",
-      "title": "Meta do Uber pelo Didur Fin",
-      "body": "com o Fin ligado, o card usa o alvo do mês que o ciclo fecha; extra muda nos dois"
-     },
-     {
-      "emoji": "⏱️",
-      "area": "Jornada",
-      "title": "Jornada ao vivo no Didur Fin",
-      "body": "a jornada em curso e as encerradas aparecem no Fin novo, com ganhos por app"
-     },
-     {
-      "emoji": "📜",
-      "area": "Histórico",
-      "title": "kWh de cada conta nas Recargas",
-      "body": "o cabeçalho da conta de luz mostra os kWh junto do valor"
-     },
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Carro (OBD) na versão da Play",
-      "body": "adaptador, carro e gravação numa tela própria, em Jornada e viagens",
-      "highlight": true,
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "📲",
-      "area": "App",
-      "title": "Sino do Início com as notificações",
-      "body": "o que o app avisou fica guardado 30 dias; o que pede ação fica no alto até resolver",
-      "highlight": true
-     },
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Janela Motivo",
-      "body": "a classe e o que a decidiu, com R$/km, R$/hora e a busca cada um na sua régua",
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🎯",
-      "area": "Metas",
-      "title": "Semana ao volante em litros",
-      "body": "no carro a combustão, o que dava para guardar em R$ e litros e a média em km/L",
-      "platforms": [
-       "android"
-      ]
-     }
-    ],
-    "changed": [
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Regular em todo lugar",
-      "body": "card da oferta, notificação e Voz dizem Regular, como o Histórico e a gaveta"
-     },
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Bluetooth só ao conectar",
-      "body": "a permissão do adaptador é pedida no toque em Conectar, nunca antes",
-      "platforms": [
-       "android"
-      ]
-     }
-    ],
-    "fixed": [
-     {
-      "emoji": "🧩",
-      "area": "Painel rápido",
-      "title": "Gaveta: limiares do Motor inteiros",
-      "body": "Mínimo, Boa e Ótima não se sobrepõem; a unidade fica embaixo do valor"
-     },
-     {
-      "emoji": "🧩",
-      "area": "Painel rápido",
-      "title": "Gaveta: linha do lucro sem corte",
-      "body": "na gaveta estreita o custo e o km morto aparecem na forma curta"
-     },
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Nota do passageiro com duas casas",
-      "body": "card, painel e gaveta mostram 4,95 como o Histórico, e não 5,0"
-     },
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Filtros com vírgula na lista",
-      "body": "os valores aparecem como R$ 20,00 e 0,95, e não 20.0 e 0.95"
-     },
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Busca acha tarifas e carregadores",
-      "body": "tarifa, horário reduzido, carregadores e bateria levam a Custos do veículo"
-     },
-     {
-      "emoji": "⚙️",
-      "area": "Configurações",
-      "title": "Estado do Shizuku no índice",
-      "body": "a linha mostra se está conectado, desligado ou sem permissão",
-      "direct": true,
-      "platforms": [
-       "android"
-      ]
-     },
-     {
-      "emoji": "🗺️",
-      "area": "Mapa",
-      "title": "Carregadores com o nome do posto",
-      "body": "os da OnCharge mostram o nome em vez do código do aparelho"
-     },
-     {
-      "emoji": "💰",
-      "area": "Lançamentos",
-      "title": "Recarga que não houve, pelo OBD",
-      "body": "dia sem OBD com a bateria igual no fim não pede mais \"Recarregou — onde?\""
-     },
-     {
-      "emoji": "💰",
-      "area": "Lançamentos",
-      "title": "\"Marcar o lugar\" da recarga abre de novo",
-      "body": "no cartão \"Recarregou — onde?\" do Início o toque não abria a folha Casa · Rua · Grátis"
-     },
-     {
-      "emoji": "🚗",
-      "area": "Corrida",
-      "title": "Corrida parada não volta sozinha",
-      "body": "sem etapa nova há mais de 1 h, o app pergunta se ela ainda está em andamento",
-      "platforms": [
-       "android"
-      ]
-     }
-    ]
-   },
-   "new": [
-    "Meta do Uber pelo Didur Fin: com o Fin ligado, o card usa o alvo do mês que o ciclo fecha; extra muda nos dois",
-    "Jornada ao vivo no Didur Fin: a jornada em curso e as encerradas aparecem no Fin novo, com ganhos por app",
-    "kWh de cada conta nas Recargas: o cabeçalho da conta de luz mostra os kWh junto do valor",
-    "Carro (OBD) na versão da Play: adaptador, carro e gravação numa tela própria, em Jornada e viagens",
-    "Sino do Início com as notificações: o que o app avisou fica guardado 30 dias; o que pede ação fica no alto até resolver",
-    "Janela Motivo: a classe e o que a decidiu, com R$/km, R$/hora e a busca cada um na sua régua",
-    "Semana ao volante em litros: no carro a combustão, o que dava para guardar em R$ e litros e a média em km/L"
-   ],
-   "changed": [
-    "Regular em todo lugar: card da oferta, notificação e Voz dizem Regular, como o Histórico e a gaveta",
-    "Bluetooth só ao conectar: a permissão do adaptador é pedida no toque em Conectar, nunca antes"
-   ],
-   "fixed": [
-    "Gaveta: limiares do Motor inteiros: Mínimo, Boa e Ótima não se sobrepõem; a unidade fica embaixo do valor",
-    "Gaveta: linha do lucro sem corte: na gaveta estreita o custo e o km morto aparecem na forma curta",
-    "Nota do passageiro com duas casas: card, painel e gaveta mostram 4,95 como o Histórico, e não 5,0",
-    "Filtros com vírgula na lista: os valores aparecem como R$ 20,00 e 0,95, e não 20.0 e 0.95",
-    "Busca acha tarifas e carregadores: tarifa, horário reduzido, carregadores e bateria levam a Custos do veículo",
-    "Estado do Shizuku no índice: a linha mostra se está conectado, desligado ou sem permissão",
-    "Carregadores com o nome do posto: os da OnCharge mostram o nome em vez do código do aparelho",
-    "Recarga que não houve, pelo OBD: dia sem OBD com a bateria igual no fim não pede mais \"Recarregou — onde?\"",
-    "\"Marcar o lugar\" da recarga abre de novo: no cartão \"Recarregou — onde?\" do Início o toque não abria a folha Casa · Rua · Grátis",
-    "Corrida parada não volta sozinha: sem etapa nova há mais de 1 h, o app pergunta se ela ainda está em andamento"
    ]
   }
  ]
