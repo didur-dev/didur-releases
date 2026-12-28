@@ -1,10 +1,10 @@
 {
  "version": "0.1.0",
- "build": 17,
+ "build": 18,
  "minBuild": 0,
- "publishedAt": "2026-12-28T16:19:53-03:00",
+ "publishedAt": "2026-12-28T17:19:08-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:android:2f21583286f82fba203cf5/releases/7u9v66k7164n8?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:android:2f21583286f82fba203cf5/releases/2mnans5oaog4o?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:ios:dcb4e81d38576455203cf5/releases/27r4i6mgd5ncg?utm_source=firebase-tools"
@@ -13,6 +13,22 @@
   "url": ""
  },
  "history": [
+  {
+   "version": "0.1.0",
+   "build": 18,
+   "date": "28/12",
+   "new": [],
+   "changed": [
+    {
+     "emoji": "🏠",
+     "area": "Início",
+     "title": "Falta fazer no Uber no próximo mês",
+     "body": "o planejamento diz quanto rodar para completar o que a sobra não paga",
+     "highlight": true
+    }
+   ],
+   "fixed": []
+  },
   {
    "version": "0.1.0",
    "build": 17,
@@ -321,28 +337,6 @@
      "area": "App",
      "title": "Registro estragado",
      "body": "um registro com defeito não derruba mais a tela inteira de cartões, gastos ou entradas"
-    }
-   ]
-  },
-  {
-   "version": "0.1.0",
-   "build": 8,
-   "date": "12/12",
-   "new": [],
-   "changed": [
-    {
-     "emoji": "🛒",
-     "area": "Gastos",
-     "title": "Por data, dia a dia",
-     "body": "os gastos do mês e a fatura se agrupam por dia, com o total de cada dia"
-    }
-   ],
-   "fixed": [
-    {
-     "emoji": "📲",
-     "area": "App",
-     "title": "Primeiro uso",
-     "body": "correções nos passos de quem abre o app pela primeira vez"
     }
    ]
   }
