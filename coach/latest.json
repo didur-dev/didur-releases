@@ -1,18 +1,104 @@
 {
  "version": "0.1.0",
- "build": 19,
+ "build": 20,
  "minBuild": 0,
- "publishedAt": "2026-12-29T14:28:58-03:00",
+ "publishedAt": "2026-12-29T15:36:36-03:00",
  "android": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:android:dd827925ad59d053a35159/releases/19b3lvho3lqt8?utm_source=firebase-tools"
  },
  "ios": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:ios:65bf419818ed1590a35159/releases/767jeatntccgg?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:ios:65bf419818ed1590a35159/releases/57thae6flqlho?utm_source=firebase-tools"
  },
  "macos": {
   "url": ""
  },
  "history": [
+  {
+   "version": "0.1.0",
+   "build": 20,
+   "date": "29/12",
+   "new": [
+    {
+     "emoji": "📲",
+     "area": "App",
+     "title": "Primeiro acesso",
+     "body": "entre com o Google e configure em seguida, já com o seu nome.",
+     "highlight": true
+    },
+    {
+     "emoji": "🤝",
+     "area": "Amigos",
+     "title": "Já na configuração",
+     "body": "escolha o seu @ e chame um amigo antes mesmo de abrir o app."
+    },
+    {
+     "emoji": "⚖️",
+     "area": "Corpo",
+     "title": "Seus dias na pesagem",
+     "body": "o peso em 7, 30 ou 90 dias logo no resultado; toque num ponto para ver o dia.",
+     "highlight": true
+    },
+    {
+     "emoji": "⚙️",
+     "area": "Ajustes",
+     "title": "Escolha como lembrar",
+     "body": "com som, sem som ou só no cartão da tela bloqueada, e de quais refeições.",
+     "highlight": true
+    },
+    {
+     "emoji": "⚙️",
+     "area": "Ajustes",
+     "title": "Cartão O dia do seu jeito",
+     "body": "ligue, desligue e escolha o que ele mostra, em Notificações."
+    },
+    {
+     "emoji": "⚙️",
+     "area": "Ajustes",
+     "title": "Botões no aviso da refeição",
+     "body": "Comi o planejado, em 30 minutos ou hoje não, sem abrir o app.",
+     "highlight": true
+    },
+    {
+     "emoji": "⚙️",
+     "area": "Ajustes",
+     "title": "Cartão O dia no Android",
+     "body": "o que vem agora, fixo na tela bloqueada e sem som.",
+     "highlight": true,
+     "platforms": [
+      "android"
+     ]
+    }
+   ],
+   "changed": [
+    {
+     "emoji": "☁️",
+     "area": "Conta",
+     "title": "O Coach pede conta",
+     "body": "quem usava sem conta entra uma vez; o que registrou continua.",
+     "highlight": true
+    },
+    {
+     "emoji": "⚙️",
+     "area": "Ajustes",
+     "title": "Um por refeição",
+     "body": "antes eram dois; o segundo, 45 minutos depois, agora é opcional.",
+     "highlight": true
+    },
+    {
+     "emoji": "⚖️",
+     "area": "Corpo",
+     "title": "Mais etiquetas de quando foi",
+     "body": "Antes de comer e Antes de dormir."
+    },
+    {
+     "emoji": "⚖️",
+     "area": "Corpo",
+     "title": "Duas no mesmo dia",
+     "body": "a comparação diz a hora, como \"que às 12:14\", no lugar de \"hoje\"."
+    }
+   ],
+   "fixed": []
+  },
   {
    "version": "0.1.0",
    "build": 19,
@@ -355,21 +441,6 @@
      "body": "mostra o que sai e o que entra; já treinou hoje, vale amanhã."
     }
    ],
-   "fixed": []
-  },
-  {
-   "version": "0.1.0",
-   "build": 9,
-   "date": "28/12",
-   "new": [
-    {
-     "emoji": "🏋️",
-     "area": "Treino",
-     "title": "Importar o treino que você já tem",
-     "body": "o pedido para a IA só converte a sua ficha, sem mudar nada."
-    }
-   ],
-   "changed": [],
    "fixed": []
   }
  ]
