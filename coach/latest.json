@@ -1,10 +1,10 @@
 {
  "version": "0.1.0",
- "build": 18,
+ "build": 19,
  "minBuild": 0,
- "publishedAt": "2026-12-29T13:11:02-03:00",
+ "publishedAt": "2026-12-29T14:28:44-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:android:dd827925ad59d053a35159/releases/0lg8jd55aldoo?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:android:dd827925ad59d053a35159/releases/19b3lvho3lqt8?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:ios:65bf419818ed1590a35159/releases/6clh0gm0mq4ng?utm_source=firebase-tools"
@@ -13,6 +13,62 @@
   "url": ""
  },
  "history": [
+  {
+   "version": "0.1.0",
+   "build": 19,
+   "date": "29/12",
+   "new": [
+    {
+     "emoji": "🍽️",
+     "area": "Dieta",
+     "title": "O dia por turno",
+     "body": "cada comida na sua linha, em Manhã, Tarde e Noite, com ou sem plano.",
+     "highlight": true
+    },
+    {
+     "emoji": "🍽️",
+     "area": "Dieta",
+     "title": "Ver e editar a comida",
+     "body": "toque para ver os números; em Editar, mude quantidade, turno ou foto.",
+     "highlight": true
+    },
+    {
+     "emoji": "🍽️",
+     "area": "Dieta",
+     "title": "Foto fica guardada",
+     "body": "a do prato aparece no dia e vai para a sua conta, no Wi-Fi."
+    },
+    {
+     "emoji": "🍽️",
+     "area": "Dieta",
+     "title": "Parar de seguir o plano",
+     "body": "desative ou exclua em Plano da dieta; o que você registrou continua.",
+     "highlight": true
+    },
+    {
+     "emoji": "🍽️",
+     "area": "Dieta",
+     "title": "Quantas porções",
+     "body": "no código de barras, meia, uma ou a embalagem inteira, também em ml."
+    }
+   ],
+   "changed": [
+    {
+     "emoji": "🍽️",
+     "area": "Dieta",
+     "title": "Comi diferente",
+     "body": "só parte, outra coisa ou não comi; e não comi deixa de cobrar."
+    }
+   ],
+   "fixed": [
+    {
+     "emoji": "🍽️",
+     "area": "Dieta",
+     "title": "Produto pela metade",
+     "body": "o código que não abria agora abre e diz o que conferir no rótulo."
+    }
+   ]
+  },
   {
    "version": "0.1.0",
    "build": 18,
@@ -311,22 +367,6 @@
      "area": "Treino",
      "title": "Importar o treino que você já tem",
      "body": "o pedido para a IA só converte a sua ficha, sem mudar nada."
-    }
-   ],
-   "changed": [],
-   "fixed": []
-  },
-  {
-   "version": "0.1.0",
-   "build": 8,
-   "date": "28/12",
-   "new": [
-    {
-     "emoji": "🤝",
-     "area": "Amigos",
-     "title": "A sua foto abre o seu perfil",
-     "body": "no alto da aba e nos seus treinos, com semana, músculos e Editar.",
-     "highlight": true
     }
    ],
    "changed": [],
