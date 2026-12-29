@@ -1,10 +1,10 @@
 {
  "version": "0.1.0",
- "build": 17,
+ "build": 18,
  "minBuild": 0,
- "publishedAt": "2026-12-29T11:22:45-03:00",
+ "publishedAt": "2026-12-29T13:10:45-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:android:dd827925ad59d053a35159/releases/53v5cm263lvk8?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:android:dd827925ad59d053a35159/releases/0lg8jd55aldoo?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:ios:65bf419818ed1590a35159/releases/6kcnqmq5nqgqo?utm_source=firebase-tools"
@@ -13,6 +13,62 @@
   "url": ""
  },
  "history": [
+  {
+   "version": "0.1.0",
+   "build": 18,
+   "date": "29/12",
+   "new": [
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Animação de perna e glúteo",
+     "body": "agachamento, elevação pélvica, terra romeno e mais: 18 movimentos novos.",
+     "highlight": true
+    },
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Três exercícios",
+     "body": "búlgaro com halteres, pull-through e rosca alternada, para todos."
+    }
+   ],
+   "changed": [
+    {
+     "emoji": "⚖️",
+     "area": "Corpo",
+     "title": "Pesar na frente",
+     "body": "o botão fica no alto do Corpo e abre direto na balança.",
+     "highlight": true
+    }
+   ],
+   "fixed": [
+    {
+     "emoji": "⚖️",
+     "area": "Corpo",
+     "title": "Peso na hora",
+     "body": "o Coach se conecta à balança, e o número muda junto com o visor.",
+     "highlight": true
+    },
+    {
+     "emoji": "⚖️",
+     "area": "Corpo",
+     "title": "O peso não some",
+     "body": "se o sinal demora, ele fica na tela e o resultado abre quando chegar."
+    },
+    {
+     "emoji": "⚖️",
+     "area": "Corpo",
+     "title": "Pesou sem o celular",
+     "body": "a última pesagem que a balança guardou fica disponível por 7 dias."
+    },
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Flexora dobra o joelho",
+     "body": "a animação dela mostrava a perna esticando, como na extensora."
+    }
+   ]
+  },
   {
    "version": "0.1.0",
    "build": 17,
@@ -275,84 +331,6 @@
    ],
    "changed": [],
    "fixed": []
-  },
-  {
-   "version": "0.1.0",
-   "build": 7,
-   "date": "28/12",
-   "new": [
-    {
-     "emoji": "🍽️",
-     "area": "Dieta",
-     "title": "Desfazer no plano",
-     "body": "salvar o plano mostra o que muda, antes e depois, e dá para voltar atrás.",
-     "highlight": true
-    },
-    {
-     "emoji": "🍽️",
-     "area": "Dieta",
-     "title": "O que faltou vira lista",
-     "body": "no fim da compra, um toque põe o que você não achou numa lista nova."
-    },
-    {
-     "emoji": "🏋️",
-     "area": "Treino",
-     "title": "Desfazer ao apagar",
-     "body": "treino feito, treino do programa e exercício do plano voltam num toque."
-    }
-   ],
-   "changed": [
-    {
-     "emoji": "🍽️",
-     "area": "Dieta",
-     "title": "Editar o plano",
-     "body": "eram cinco telas, agora são duas; alimento e troca abrem por cima."
-    },
-    {
-     "emoji": "🍽️",
-     "area": "Dieta",
-     "title": "Dieta do TotalPass",
-     "body": "o CPF e a escolha na mesma tela, e você confere tudo antes de usar."
-    },
-    {
-     "emoji": "🏠",
-     "area": "Hoje",
-     "title": "Água por cima",
-     "body": "tocar na água abre a folha ali mesmo, sem trocar de aba."
-    },
-    {
-     "emoji": "🏠",
-     "area": "Hoje",
-     "title": "Segurar um aviso",
-     "body": "abre uma folha com o caminho, Adiar e Dispensar."
-    },
-    {
-     "emoji": "🏠",
-     "area": "Hoje",
-     "title": "O que aparece no Hoje",
-     "body": "só liga e desliga cada bloco; quem mudou a ordem volta à padrão."
-    },
-    {
-     "emoji": "⚙️",
-     "area": "Ajustes",
-     "title": "Dados pessoais",
-     "body": "cada dado muda na própria folha, e o que não vale diz por quê."
-    }
-   ],
-   "fixed": [
-    {
-     "emoji": "🏠",
-     "area": "Hoje",
-     "title": "Como conta",
-     "body": "o texto dizia que tudo vale 1; treino, refeição e água valem 2."
-    },
-    {
-     "emoji": "🍽️",
-     "area": "Dieta",
-     "title": "Água de outro dia",
-     "body": "abrir a água por um dia passado mostra a daquele dia, não a de hoje."
-    }
-   ]
   }
  ]
 }
