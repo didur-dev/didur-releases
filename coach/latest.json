@@ -1,0 +1,358 @@
+{
+ "version": "0.1.0",
+ "build": 17,
+ "minBuild": 0,
+ "publishedAt": "2026-12-29T11:22:22-03:00",
+ "android": {
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:android:dd827925ad59d053a35159/releases/53v5cm263lvk8?utm_source=firebase-tools"
+ },
+ "ios": {
+  "url": ""
+ },
+ "macos": {
+  "url": ""
+ },
+ "history": [
+  {
+   "version": "0.1.0",
+   "build": 17,
+   "date": "29/12",
+   "new": [
+    {
+     "emoji": "📲",
+     "area": "App",
+     "title": "Aviso de versão nova",
+     "body": "o Coach avisa quando sai uma versão e mostra o que mudou desde a sua.",
+     "highlight": true
+    },
+    {
+     "emoji": "📲",
+     "area": "App",
+     "title": "Procurar atualização",
+     "body": "em Ajustes › Aparência e sobre, confira na hora se há versão nova."
+    }
+   ],
+   "changed": [
+    {
+     "emoji": "🍽️",
+     "area": "Dieta",
+     "title": "A IA separa o lanche",
+     "body": "o sanduíche vem em pão, presunto e queijo, para corrigir só a parte errada."
+    },
+    {
+     "emoji": "🍽️",
+     "area": "Dieta",
+     "title": "Revisar mais claro",
+     "body": "cada alimento mostra a proteína com nome e as calorias embaixo."
+    },
+    {
+     "emoji": "☁️",
+     "area": "Conta",
+     "title": "Programa na hora",
+     "body": "mudou o treino num celular, o outro recebe em segundos, com o app aberto."
+    }
+   ],
+   "fixed": [
+    {
+     "emoji": "🍽️",
+     "area": "Dieta",
+     "title": "Tabela em embalagem torta",
+     "body": "a foto da garrafa inclinada saía com os números trocados."
+    },
+    {
+     "emoji": "🍽️",
+     "area": "Dieta",
+     "title": "Conta que não fecha",
+     "body": "se os números não explicam as calorias, o app avisa antes de guardar."
+    },
+    {
+     "emoji": "☁️",
+     "area": "Conta",
+     "title": "O mesmo treino em dois celulares",
+     "body": "mexido nos dois no mesmo dia, agora vale o mais recente em ambos."
+    }
+   ]
+  },
+  {
+   "version": "0.1.0",
+   "build": 16,
+   "date": "29/12",
+   "new": [
+    {
+     "emoji": "⚖️",
+     "area": "Corpo",
+     "title": "Pesar direto pela balança",
+     "body": "suba na balança Xiaomi e o peso e a gordura aparecem no Coach, sem outro app.",
+     "highlight": true
+    },
+    {
+     "emoji": "⚖️",
+     "area": "Corpo",
+     "title": "Histórico que se arrasta",
+     "body": "deslize no gráfico e veja o corpo inteiro naquele dia, um indicador por vez.",
+     "highlight": true
+    },
+    {
+     "emoji": "⚖️",
+     "area": "Corpo",
+     "title": "Comparar duas pesagens",
+     "body": "veja quanto da diferença é gordura e quanto é músculo, em quilos."
+    },
+    {
+     "emoji": "⚖️",
+     "area": "Corpo",
+     "title": "A nota do Coach",
+     "body": "metade gordura, metade músculo, com quanto falta para 100 e a nota na sua meta."
+    },
+    {
+     "emoji": "⚖️",
+     "area": "Corpo",
+     "title": "Pesar uma visita",
+     "body": "quem não tem o app se pesa, nada fica guardado, e leva uma imagem para compartilhar."
+    }
+   ],
+   "changed": [
+    {
+     "emoji": "⚖️",
+     "area": "Corpo",
+     "title": "Igual com igual",
+     "body": "marque quando foi a pesagem; a tendência e as diferenças usam só as do mesmo momento."
+    }
+   ],
+   "fixed": []
+  },
+  {
+   "version": "0.1.0",
+   "build": 15,
+   "date": "29/12",
+   "new": [
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Séries e descanso já sugeridos",
+     "body": "ao pôr um exercício, vêm as séries, o descanso e o ritmo indicados para ele.",
+     "highlight": true
+    },
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Ícones novos",
+     "body": "abdutora, prancha, flexão e glúteo na polia ganharam desenho próprio."
+    }
+   ],
+   "changed": [
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Fichas com texto novo",
+     "body": "as instruções da biblioteca foram reescritas, mais curtas, e os vídeos continuam."
+    }
+   ],
+   "fixed": []
+  },
+  {
+   "version": "0.1.0",
+   "build": 14,
+   "date": "28/12",
+   "new": [
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Exercícios novos sem atualizar o app",
+     "body": "a biblioteca cresce pela internet, e a ficha aparece sozinha.",
+     "highlight": true
+    },
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Mais 15 exercícios",
+     "body": "supino e agachamento com barra, terra romeno, elevação pélvica e outros, com ficha."
+    }
+   ],
+   "changed": [],
+   "fixed": []
+  },
+  {
+   "version": "0.1.0",
+   "build": 13,
+   "date": "28/12",
+   "new": [
+    {
+     "emoji": "🤝",
+     "area": "Amigos",
+     "title": "A sua foto do Google",
+     "body": "entrou com o Google, o perfil já vem com a foto; dá para trocar ou tirar.",
+     "highlight": true
+    },
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "A versão Rápida no treino de IA",
+     "body": "Completo, Leve e Rápido já vêm prontos quando você importa."
+    }
+   ],
+   "changed": [],
+   "fixed": [
+    {
+     "emoji": "🤝",
+     "area": "Amigos",
+     "title": "Amigo novo na hora",
+     "body": "pedido e amizade aparecem com o app aberto, sem reabrir, e contam no sino."
+    }
+   ]
+  },
+  {
+   "version": "0.1.0",
+   "build": 11,
+   "date": "28/12",
+   "new": [],
+   "changed": [],
+   "fixed": [
+    {
+     "emoji": "☁️",
+     "area": "Conta",
+     "title": "Entrar com Google",
+     "body": "entrar num app Didur não tira mais a sua conta do outro"
+    }
+   ]
+  },
+  {
+   "version": "0.1.0",
+   "build": 10,
+   "date": "28/12",
+   "new": [
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Meus programas",
+     "body": "guarde um treino para depois, troque quando quiser e volte a um antigo.",
+     "highlight": true
+    },
+    {
+     "emoji": "🤝",
+     "area": "Amigos",
+     "title": "Os treinos no perfil",
+     "body": "Resumo e Treinos, no seu e no do amigo, com cada treino em cartão."
+    }
+   ],
+   "changed": [
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Trocar de programa pergunta antes",
+     "body": "mostra o que sai e o que entra; já treinou hoje, vale amanhã."
+    }
+   ],
+   "fixed": []
+  },
+  {
+   "version": "0.1.0",
+   "build": 9,
+   "date": "28/12",
+   "new": [
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Importar o treino que você já tem",
+     "body": "o pedido para a IA só converte a sua ficha, sem mudar nada."
+    }
+   ],
+   "changed": [],
+   "fixed": []
+  },
+  {
+   "version": "0.1.0",
+   "build": 8,
+   "date": "28/12",
+   "new": [
+    {
+     "emoji": "🤝",
+     "area": "Amigos",
+     "title": "A sua foto abre o seu perfil",
+     "body": "no alto da aba e nos seus treinos, com semana, músculos e Editar.",
+     "highlight": true
+    }
+   ],
+   "changed": [],
+   "fixed": []
+  },
+  {
+   "version": "0.1.0",
+   "build": 7,
+   "date": "28/12",
+   "new": [
+    {
+     "emoji": "🍽️",
+     "area": "Dieta",
+     "title": "Desfazer no plano",
+     "body": "salvar o plano mostra o que muda, antes e depois, e dá para voltar atrás.",
+     "highlight": true
+    },
+    {
+     "emoji": "🍽️",
+     "area": "Dieta",
+     "title": "O que faltou vira lista",
+     "body": "no fim da compra, um toque põe o que você não achou numa lista nova."
+    },
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Desfazer ao apagar",
+     "body": "treino feito, treino do programa e exercício do plano voltam num toque."
+    }
+   ],
+   "changed": [
+    {
+     "emoji": "🍽️",
+     "area": "Dieta",
+     "title": "Editar o plano",
+     "body": "eram cinco telas, agora são duas; alimento e troca abrem por cima."
+    },
+    {
+     "emoji": "🍽️",
+     "area": "Dieta",
+     "title": "Dieta do TotalPass",
+     "body": "o CPF e a escolha na mesma tela, e você confere tudo antes de usar."
+    },
+    {
+     "emoji": "🏠",
+     "area": "Hoje",
+     "title": "Água por cima",
+     "body": "tocar na água abre a folha ali mesmo, sem trocar de aba."
+    },
+    {
+     "emoji": "🏠",
+     "area": "Hoje",
+     "title": "Segurar um aviso",
+     "body": "abre uma folha com o caminho, Adiar e Dispensar."
+    },
+    {
+     "emoji": "🏠",
+     "area": "Hoje",
+     "title": "O que aparece no Hoje",
+     "body": "só liga e desliga cada bloco; quem mudou a ordem volta à padrão."
+    },
+    {
+     "emoji": "⚙️",
+     "area": "Ajustes",
+     "title": "Dados pessoais",
+     "body": "cada dado muda na própria folha, e o que não vale diz por quê."
+    }
+   ],
+   "fixed": [
+    {
+     "emoji": "🏠",
+     "area": "Hoje",
+     "title": "Como conta",
+     "body": "o texto dizia que tudo vale 1; treino, refeição e água valem 2."
+    },
+    {
+     "emoji": "🍽️",
+     "area": "Dieta",
+     "title": "Água de outro dia",
+     "body": "abrir a água por um dia passado mostra a daquele dia, não a de hoje."
+    }
+   ]
+  }
+ ]
+}
