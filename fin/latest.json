@@ -1,10 +1,10 @@
 {
  "version": "0.1.0",
- "build": 20,
+ "build": 21,
  "minBuild": 0,
- "publishedAt": "2026-12-28T19:18:44-03:00",
+ "publishedAt": "2026-12-29T13:59:51-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:android:2f21583286f82fba203cf5/releases/74etrs2814ahg?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:android:2f21583286f82fba203cf5/releases/7h7g4k1do7vbo?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:141096820016:ios:dcb4e81d38576455203cf5/releases/46tqu0p8foueo?utm_source=firebase-tools"
@@ -13,6 +13,37 @@
   "url": ""
  },
  "history": [
+  {
+   "version": "0.1.0",
+   "build": 21,
+   "date": "29/12",
+   "new": [
+    {
+     "emoji": "🛒",
+     "area": "Gastos",
+     "title": "Buscar a nota depois",
+     "body": "a Sefaz ainda não tem a nota? Lance o valor e traga os itens mais tarde, sem o papel",
+     "highlight": true
+    }
+   ],
+   "changed": [
+    {
+     "emoji": "🛒",
+     "area": "Gastos",
+     "title": "Itens da nota",
+     "body": "nome fácil de ler, quantidade na frente e o que pesou mais primeiro",
+     "highlight": true
+    }
+   ],
+   "fixed": [
+    {
+     "emoji": "🛒",
+     "area": "Gastos",
+     "title": "Nota de agora há pouco",
+     "body": "o app avisa na hora que a Sefaz não abriu, sem gastar tentativas até bloquear"
+    }
+   ]
+  },
   {
    "version": "0.1.0",
    "build": 20,
@@ -267,57 +298,6 @@
      "area": "App",
      "title": "Primeiro widget já com os números",
      "body": "o widget adicionado não pede mais para abrir o app antes"
-    }
-   ]
-  },
-  {
-   "version": "0.1.0",
-   "build": 11,
-   "date": "14/12",
-   "new": [
-    {
-     "emoji": "📲",
-     "area": "App",
-     "title": "Widgets na tela inicial",
-     "body": "oito widgets: a pagar da semana, sobra, lançar gasto, Uber, fatura, bancos, gastos e guardado",
-     "highlight": true
-    },
-    {
-     "emoji": "💳",
-     "area": "Cartões",
-     "title": "Abrir a fatura do e-mail",
-     "body": "toque no anexo OFX e escolha o Didur Fin: o cartão e o mês já vêm marcados",
-     "highlight": true
-    },
-    {
-     "emoji": "📲",
-     "area": "App",
-     "title": "Widgets na tela de bloqueio",
-     "body": "a pagar, Uber, sobra, fatura e bancos também na tela de bloqueio do iPhone",
-     "platforms": [
-      "ios"
-     ]
-    },
-    {
-     "emoji": "⚙️",
-     "area": "Ajustes",
-     "title": "Widgets",
-     "body": "a lista dos widgets, com \"Adicionar\" para pôr na tela inicial sem procurar",
-     "platforms": [
-      "android"
-     ]
-    }
-   ],
-   "changed": [],
-   "fixed": [
-    {
-     "emoji": "💳",
-     "area": "Cartões",
-     "title": "Importar a fatura no iPhone",
-     "body": "o arquivo OFX aparecia apagado no Arquivos e não dava para escolher",
-     "platforms": [
-      "ios"
-     ]
     }
    ]
   }
