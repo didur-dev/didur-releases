@@ -1,18 +1,40 @@
 {
  "version": "0.1.0",
- "build": 24,
+ "build": 25,
  "minBuild": 0,
- "publishedAt": "2026-12-30T11:29:06-03:00",
+ "publishedAt": "2026-12-30T17:14:46-03:00",
  "android": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:android:dd827925ad59d053a35159/releases/65kp3bpn95kl8?utm_source=firebase-tools"
  },
  "ios": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:ios:65bf419818ed1590a35159/releases/3cqedp0ph2ac0?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:ios:65bf419818ed1590a35159/releases/0isgn4jvtkg9g?utm_source=firebase-tools"
  },
  "macos": {
   "url": ""
  },
  "history": [
+  {
+   "version": "0.1.0",
+   "build": 25,
+   "date": "30/12",
+   "new": [
+    {
+     "emoji": "⚖️",
+     "area": "Corpo",
+     "title": "Pese um amigo",
+     "body": "escolha quem subiu, e a pesagem vai para o Coach dessa pessoa.",
+     "highlight": true
+    },
+    {
+     "emoji": "⚖️",
+     "area": "Corpo",
+     "title": "Foi você?",
+     "body": "quem sobe na balança de um amigo confirma, guarda e decide se a gordura aparece para ele."
+    }
+   ],
+   "changed": [],
+   "fixed": []
+  },
   {
    "version": "0.1.0",
    "build": 24,
@@ -561,35 +583,6 @@
      "area": "Corpo",
      "title": "Igual com igual",
      "body": "marque quando foi a pesagem; a tendência e as diferenças usam só as do mesmo momento."
-    }
-   ],
-   "fixed": []
-  },
-  {
-   "version": "0.1.0",
-   "build": 15,
-   "date": "29/12",
-   "new": [
-    {
-     "emoji": "🏋️",
-     "area": "Treino",
-     "title": "Séries e descanso já sugeridos",
-     "body": "ao pôr um exercício, vêm as séries, o descanso e o ritmo indicados para ele.",
-     "highlight": true
-    },
-    {
-     "emoji": "🏋️",
-     "area": "Treino",
-     "title": "Ícones novos",
-     "body": "abdutora, prancha, flexão e glúteo na polia ganharam desenho próprio."
-    }
-   ],
-   "changed": [
-    {
-     "emoji": "🏋️",
-     "area": "Treino",
-     "title": "Fichas com texto novo",
-     "body": "as instruções da biblioteca foram reescritas, mais curtas, e os vídeos continuam."
     }
    ],
    "fixed": []
