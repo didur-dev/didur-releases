@@ -1,18 +1,90 @@
 {
  "version": "0.1.0",
- "build": 20,
+ "build": 22,
  "minBuild": 0,
- "publishedAt": "2026-12-29T15:37:18-03:00",
+ "publishedAt": "2026-12-30T00:15:04-03:00",
  "android": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:android:dd827925ad59d053a35159/releases/52umdf5g5ent8?utm_source=firebase-tools"
  },
  "ios": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:ios:65bf419818ed1590a35159/releases/57thae6flqlho?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:ios:65bf419818ed1590a35159/releases/5onao2ierbvh0?utm_source=firebase-tools"
  },
  "macos": {
   "url": ""
  },
  "history": [
+  {
+   "version": "0.1.0",
+   "build": 22,
+   "date": "29/12",
+   "new": [
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Treine só pelo celular",
+     "body": "sem relógio, toque em Começar e vá série por série, no iPhone ou no Android.",
+     "highlight": true
+    },
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Descanso com aviso",
+     "body": "conta no topo da tela e avisa na tela bloqueada, com a próxima série e a carga.",
+     "highlight": true
+    },
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Aparelho ocupado",
+     "body": "faça um parecido, faça outro antes ou espere; as séries feitas ficam guardadas."
+    },
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Feche e volte depois",
+     "body": "o treino aberto espera na aba Treino e no Hoje, na mesma série."
+    },
+    {
+     "emoji": "⌚",
+     "area": "Relógio",
+     "title": "Não respondeu?",
+     "body": "Treinar pelo celular aparece logo abaixo de Tentar de novo.",
+     "platforms": [
+      "ios"
+     ]
+    }
+   ],
+   "changed": [],
+   "fixed": []
+  },
+  {
+   "version": "0.1.0",
+   "build": 21,
+   "date": "29/12",
+   "new": [
+    {
+     "emoji": "⌚",
+     "area": "Relógio",
+     "title": "Começar pelo iPhone",
+     "body": "toque em Começar no relógio, na aba Treino ou no Hoje, e o treino abre nos dois.",
+     "highlight": true,
+     "platforms": [
+      "ios"
+     ]
+    },
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Escolha a versão antes",
+     "body": "toque em Completo, Rápido ou Leve no iPhone, e o relógio começa nela.",
+     "platforms": [
+      "ios"
+     ]
+    }
+   ],
+   "changed": [],
+   "fixed": []
+  },
   {
    "version": "0.1.0",
    "build": 20,
@@ -398,50 +470,6 @@
      "body": "pedido e amizade aparecem com o app aberto, sem reabrir, e contam no sino."
     }
    ]
-  },
-  {
-   "version": "0.1.0",
-   "build": 11,
-   "date": "28/12",
-   "new": [],
-   "changed": [],
-   "fixed": [
-    {
-     "emoji": "☁️",
-     "area": "Conta",
-     "title": "Entrar com Google",
-     "body": "entrar num app Didur não tira mais a sua conta do outro"
-    }
-   ]
-  },
-  {
-   "version": "0.1.0",
-   "build": 10,
-   "date": "28/12",
-   "new": [
-    {
-     "emoji": "🏋️",
-     "area": "Treino",
-     "title": "Meus programas",
-     "body": "guarde um treino para depois, troque quando quiser e volte a um antigo.",
-     "highlight": true
-    },
-    {
-     "emoji": "🤝",
-     "area": "Amigos",
-     "title": "Os treinos no perfil",
-     "body": "Resumo e Treinos, no seu e no do amigo, com cada treino em cartão."
-    }
-   ],
-   "changed": [
-    {
-     "emoji": "🏋️",
-     "area": "Treino",
-     "title": "Trocar de programa pergunta antes",
-     "body": "mostra o que sai e o que entra; já treinou hoje, vale amanhã."
-    }
-   ],
-   "fixed": []
   }
  ]
 }
