@@ -1,18 +1,55 @@
 {
  "version": "0.1.0",
- "build": 25,
+ "build": 26,
  "minBuild": 0,
- "publishedAt": "2026-12-30T17:15:25-03:00",
+ "publishedAt": "2026-12-30T19:54:33-03:00",
  "android": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:android:dd827925ad59d053a35159/releases/3fcr8543oqsc0?utm_source=firebase-tools"
  },
  "ios": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:ios:65bf419818ed1590a35159/releases/0isgn4jvtkg9g?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:ios:65bf419818ed1590a35159/releases/7s2kpbmorc9c8?utm_source=firebase-tools"
  },
  "macos": {
   "url": ""
  },
  "history": [
+  {
+   "version": "0.1.0",
+   "build": 26,
+   "date": "30/12",
+   "new": [
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Suas academias",
+     "body": "crie, mude o nome e apague, pelos Ajustes ou pelo nome da academia no Treino.",
+     "highlight": true
+    },
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "A academia aprende",
+     "body": "fez, ela tem o aparelho; trocou por Não tem aqui, da próxima vez já vem trocado.",
+     "highlight": true
+    }
+   ],
+   "changed": [
+    {
+     "emoji": "⚙️",
+     "area": "Ajustes",
+     "title": "Módulos no alto",
+     "body": "ligue e desligue Treino, Dieta e Corpo direto na lista."
+    }
+   ],
+   "fixed": [
+    {
+     "emoji": "⚙️",
+     "area": "Ajustes",
+     "title": "Cartão obedece aos avisos",
+     "body": "desligou refeições, água ou outro assunto, ele some do cartão O dia também."
+    }
+   ]
+  },
   {
    "version": "0.1.0",
    "build": 25,
@@ -538,54 +575,6 @@
      "body": "mexido nos dois no mesmo dia, agora vale o mais recente em ambos."
     }
    ]
-  },
-  {
-   "version": "0.1.0",
-   "build": 16,
-   "date": "29/12",
-   "new": [
-    {
-     "emoji": "⚖️",
-     "area": "Corpo",
-     "title": "Pesar direto pela balança",
-     "body": "suba na balança Xiaomi e o peso e a gordura aparecem no Coach, sem outro app.",
-     "highlight": true
-    },
-    {
-     "emoji": "⚖️",
-     "area": "Corpo",
-     "title": "Histórico que se arrasta",
-     "body": "deslize no gráfico e veja o corpo inteiro naquele dia, um indicador por vez.",
-     "highlight": true
-    },
-    {
-     "emoji": "⚖️",
-     "area": "Corpo",
-     "title": "Comparar duas pesagens",
-     "body": "veja quanto da diferença é gordura e quanto é músculo, em quilos."
-    },
-    {
-     "emoji": "⚖️",
-     "area": "Corpo",
-     "title": "A nota do Coach",
-     "body": "metade gordura, metade músculo, com quanto falta para 100 e a nota na sua meta."
-    },
-    {
-     "emoji": "⚖️",
-     "area": "Corpo",
-     "title": "Pesar uma visita",
-     "body": "quem não tem o app se pesa, nada fica guardado, e leva uma imagem para compartilhar."
-    }
-   ],
-   "changed": [
-    {
-     "emoji": "⚖️",
-     "area": "Corpo",
-     "title": "Igual com igual",
-     "body": "marque quando foi a pesagem; a tendência e as diferenças usam só as do mesmo momento."
-    }
-   ],
-   "fixed": []
   }
  ]
 }
