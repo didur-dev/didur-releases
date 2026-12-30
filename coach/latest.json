@@ -1,18 +1,167 @@
 {
  "version": "0.1.0",
- "build": 22,
+ "build": 23,
  "minBuild": 0,
- "publishedAt": "2026-12-30T00:15:46-03:00",
+ "publishedAt": "2026-12-30T10:19:12-03:00",
  "android": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:android:dd827925ad59d053a35159/releases/1537elh7gcgf8?utm_source=firebase-tools"
  },
  "ios": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:ios:65bf419818ed1590a35159/releases/5onao2ierbvh0?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:ios:65bf419818ed1590a35159/releases/476adqfh7tb8g?utm_source=firebase-tools"
  },
  "macos": {
   "url": ""
  },
  "history": [
+  {
+   "version": "0.1.0",
+   "build": 23,
+   "date": "30/12",
+   "new": [
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Digite a carga",
+     "body": "no treino pelo celular, toque no número e escreva, em kg ou em lb.",
+     "highlight": true
+    },
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Inclua ou troque por qualquer um",
+     "body": "no menu do treino pelo celular, só naquele dia.",
+     "highlight": true
+    },
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Terminar mais cedo",
+     "body": "diga quanto tempo tem e veja o que sai antes de confirmar."
+    },
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Série a mais ou a menos",
+     "body": "e a regulagem do aparelho, direto na série do treino pelo celular."
+    },
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Guia com som, sem relógio",
+     "body": "o ritmo toca no fone e aparece na tela, no iPhone ou no Android.",
+     "highlight": true
+    },
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Som e guia no treino",
+     "body": "a engrenagem muda o som, a voz e o ritmo sem sair da série.",
+     "highlight": true
+    }
+   ],
+   "changed": [
+    {
+     "emoji": "⌚",
+     "area": "Relógio",
+     "title": "O guia segue o seu braço",
+     "body": "fez mais devagar, ele espera e fala o número da repetição que você fez.",
+     "highlight": true,
+     "platforms": [
+      "ios"
+     ]
+    },
+    {
+     "emoji": "⌚",
+     "area": "Relógio",
+     "title": "Som novo no ritmo guiado",
+     "body": "um tom de cordas que não para, sobe na força e desce na volta.",
+     "highlight": true,
+     "platforms": [
+      "ios"
+     ]
+    },
+    {
+     "emoji": "⌚",
+     "area": "Relógio",
+     "title": "O ritmo falado antes",
+     "body": "\"Força em um, volta em três\", nos segundos de se preparar.",
+     "platforms": [
+      "ios"
+     ]
+    },
+    {
+     "emoji": "⌚",
+     "area": "Relógio",
+     "title": "Supersérie com o nome certo",
+     "body": "a pergunta explica antes, e o selo azul desfaz com um toque.",
+     "platforms": [
+      "ios"
+     ]
+    },
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Um por vez, no celular",
+     "body": "na supersérie, um toque separa os dois sem sair do treino ao vivo.",
+     "platforms": [
+      "ios"
+     ]
+    },
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Halteres de 1 em 1 kg",
+     "body": "toda a prateleira, também acima de 10 kg."
+    }
+   ],
+   "fixed": [
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Corrija qualquer série",
+     "body": "na lista do treino ao vivo, toque no exercício e ajuste repetições e carga.",
+     "platforms": [
+      "ios"
+     ]
+    },
+    {
+     "emoji": "⌚",
+     "area": "Relógio",
+     "title": "Terminei cala o iPhone",
+     "body": "o som e o guia param nos dois na mesma hora.",
+     "platforms": [
+      "ios"
+     ]
+    },
+    {
+     "emoji": "⌚",
+     "area": "Relógio",
+     "title": "Só uma voz",
+     "body": "a dica depois da série usa a voz escolhida, e a música volta logo ao volume.",
+     "platforms": [
+      "ios"
+     ]
+    },
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Tela sempre acesa",
+     "body": "no treino pelo celular ela não apaga mais no meio da série.",
+     "platforms": [
+      "android"
+     ]
+    },
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Descanso inteiro na tela",
+     "body": "o tempo grande não corta mais dos lados.",
+     "platforms": [
+      "ios"
+     ]
+    }
+   ]
+  },
   {
    "version": "0.1.0",
    "build": 22,
@@ -441,35 +590,6 @@
    ],
    "changed": [],
    "fixed": []
-  },
-  {
-   "version": "0.1.0",
-   "build": 13,
-   "date": "28/12",
-   "new": [
-    {
-     "emoji": "🤝",
-     "area": "Amigos",
-     "title": "A sua foto do Google",
-     "body": "entrou com o Google, o perfil já vem com a foto; dá para trocar ou tirar.",
-     "highlight": true
-    },
-    {
-     "emoji": "🏋️",
-     "area": "Treino",
-     "title": "A versão Rápida no treino de IA",
-     "body": "Completo, Leve e Rápido já vêm prontos quando você importa."
-    }
-   ],
-   "changed": [],
-   "fixed": [
-    {
-     "emoji": "🤝",
-     "area": "Amigos",
-     "title": "Amigo novo na hora",
-     "body": "pedido e amizade aparecem com o app aberto, sem reabrir, e contam no sino."
-    }
-   ]
   }
  ]
 }
