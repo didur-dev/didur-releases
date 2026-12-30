@@ -1,18 +1,43 @@
 {
  "version": "0.1.0",
- "build": 23,
+ "build": 24,
  "minBuild": 0,
- "publishedAt": "2026-12-30T10:19:35-03:00",
+ "publishedAt": "2026-12-30T11:23:09-03:00",
  "android": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:android:dd827925ad59d053a35159/releases/1pk63o6a19ipo?utm_source=firebase-tools"
  },
  "ios": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:ios:65bf419818ed1590a35159/releases/476adqfh7tb8g?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:ios:65bf419818ed1590a35159/releases/3cqedp0ph2ac0?utm_source=firebase-tools"
  },
  "macos": {
   "url": ""
  },
  "history": [
+  {
+   "version": "0.1.0",
+   "build": 24,
+   "date": "30/12",
+   "new": [
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Tire aquecimento ou série",
+     "body": "no treino pelo celular, pule ou tire qualquer uma, só hoje.",
+     "highlight": true
+    },
+    {
+     "emoji": "⌚",
+     "area": "Relógio",
+     "title": "Por que não abriu",
+     "body": "o Começar diz se é distância, permissão do Saúde ou o app, e como resolver.",
+     "platforms": [
+      "ios"
+     ]
+    }
+   ],
+   "changed": [],
+   "fixed": []
+  },
   {
    "version": "0.1.0",
    "build": 23,
@@ -567,28 +592,6 @@
      "body": "as instruções da biblioteca foram reescritas, mais curtas, e os vídeos continuam."
     }
    ],
-   "fixed": []
-  },
-  {
-   "version": "0.1.0",
-   "build": 14,
-   "date": "28/12",
-   "new": [
-    {
-     "emoji": "🏋️",
-     "area": "Treino",
-     "title": "Exercícios novos sem atualizar o app",
-     "body": "a biblioteca cresce pela internet, e a ficha aparece sozinha.",
-     "highlight": true
-    },
-    {
-     "emoji": "🏋️",
-     "area": "Treino",
-     "title": "Mais 15 exercícios",
-     "body": "supino e agachamento com barra, terra romeno, elevação pélvica e outros, com ficha."
-    }
-   ],
-   "changed": [],
    "fixed": []
   }
  ]
