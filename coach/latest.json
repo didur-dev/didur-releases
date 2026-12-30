@@ -2,9 +2,9 @@
  "version": "0.1.0",
  "build": 25,
  "minBuild": 0,
- "publishedAt": "2026-12-30T17:14:46-03:00",
+ "publishedAt": "2026-12-30T17:15:25-03:00",
  "android": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:android:dd827925ad59d053a35159/releases/65kp3bpn95kl8?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:android:dd827925ad59d053a35159/releases/3fcr8543oqsc0?utm_source=firebase-tools"
  },
  "ios": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:ios:65bf419818ed1590a35159/releases/0isgn4jvtkg9g?utm_source=firebase-tools"
