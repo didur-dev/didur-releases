@@ -1,18 +1,60 @@
 {
  "version": "0.1.0",
- "build": 26,
+ "build": 27,
  "minBuild": 0,
- "publishedAt": "2026-12-30T19:55:08-03:00",
+ "publishedAt": "2027-01-02T11:30:18-03:00",
  "android": {
   "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:android:dd827925ad59d053a35159/releases/2pc116ca6huuo?utm_source=firebase-tools"
  },
  "ios": {
-  "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:ios:65bf419818ed1590a35159/releases/7s2kpbmorc9c8?utm_source=firebase-tools"
+  "url": "https://appdistribution.firebase.google.com/testerapps/1:653448227996:ios:65bf419818ed1590a35159/releases/2mkkfmvb8krlo?utm_source=firebase-tools"
  },
  "macos": {
   "url": ""
  },
  "history": [
+  {
+   "version": "0.1.0",
+   "build": 27,
+   "date": "02/01",
+   "new": [
+    {
+     "emoji": "⚖️",
+     "area": "Corpo",
+     "title": "As pesagens dos amigos",
+     "body": "o que você pesa de um amigo fica com você também, num histórico só dele.",
+     "highlight": true
+    }
+   ],
+   "changed": [
+    {
+     "emoji": "⚖️",
+     "area": "Corpo",
+     "title": "Quem me pesou",
+     "body": "o peso fica com quem tem a balança; gordura e músculo, só se você deixar."
+    },
+    {
+     "emoji": "🏋️",
+     "area": "Treino",
+     "title": "Academia do zero",
+     "body": "quem começa agora recebe uma academia vazia, que aprende com o treino."
+    },
+    {
+     "emoji": "⚙️",
+     "area": "Ajustes",
+     "title": "Lista limpa todo dia",
+     "body": "refeição, água, treino e resumo somem na virada; amigos e tarefas ficam."
+    }
+   ],
+   "fixed": [
+    {
+     "emoji": "⚙️",
+     "area": "Ajustes",
+     "title": "Assunto desligado some de tudo",
+     "body": "sai na hora da lista do sino, e o Bom dia e o Resumo param de citá-lo."
+    }
+   ]
+  },
   {
    "version": "0.1.0",
    "build": 26,
@@ -513,66 +555,6 @@
      "area": "Treino",
      "title": "Flexora dobra o joelho",
      "body": "a animação dela mostrava a perna esticando, como na extensora."
-    }
-   ]
-  },
-  {
-   "version": "0.1.0",
-   "build": 17,
-   "date": "29/12",
-   "new": [
-    {
-     "emoji": "📲",
-     "area": "App",
-     "title": "Aviso de versão nova",
-     "body": "o Coach avisa quando sai uma versão e mostra o que mudou desde a sua.",
-     "highlight": true
-    },
-    {
-     "emoji": "📲",
-     "area": "App",
-     "title": "Procurar atualização",
-     "body": "em Ajustes › Aparência e sobre, confira na hora se há versão nova."
-    }
-   ],
-   "changed": [
-    {
-     "emoji": "🍽️",
-     "area": "Dieta",
-     "title": "A IA separa o lanche",
-     "body": "o sanduíche vem em pão, presunto e queijo, para corrigir só a parte errada."
-    },
-    {
-     "emoji": "🍽️",
-     "area": "Dieta",
-     "title": "Revisar mais claro",
-     "body": "cada alimento mostra a proteína com nome e as calorias embaixo."
-    },
-    {
-     "emoji": "☁️",
-     "area": "Conta",
-     "title": "Programa na hora",
-     "body": "mudou o treino num celular, o outro recebe em segundos, com o app aberto."
-    }
-   ],
-   "fixed": [
-    {
-     "emoji": "🍽️",
-     "area": "Dieta",
-     "title": "Tabela em embalagem torta",
-     "body": "a foto da garrafa inclinada saía com os números trocados."
-    },
-    {
-     "emoji": "🍽️",
-     "area": "Dieta",
-     "title": "Conta que não fecha",
-     "body": "se os números não explicam as calorias, o app avisa antes de guardar."
-    },
-    {
-     "emoji": "☁️",
-     "area": "Conta",
-     "title": "O mesmo treino em dois celulares",
-     "body": "mexido nos dois no mesmo dia, agora vale o mais recente em ambos."
     }
    ]
   }
